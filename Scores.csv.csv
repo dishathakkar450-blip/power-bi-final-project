@@ -1,0 +1,1801 @@
+StudentID,Subject,ExamType,Score,MaxScore,Term
+1001,Maths,Unit Test,18.0,25,Term 1
+1001,Science,Unit Test,15.0,25,Term 1
+1001,English,Unit Test,18.0,25,Term 1
+1001,Gujarati,Unit Test,24.0,25,Term 1
+1001,Social Science,Unit Test,17.0,25,Term 1
+1001,Maths,Mid Term,38.0,50,Term 1
+1001,Science,Mid Term,30.0,50,Term 1
+1001,English,Mid Term,36.0,50,Term 1
+1001,Gujarati,Mid Term,32.0,50,Term 1
+1001,Social Science,Mid Term,35.0,50,Term 1
+1001,Maths,Unit Test,17.0,25,Term 2
+1001,Science,Unit Test,21.0,25,Term 2
+1001,English,Unit Test,18.0,25,Term 2
+1001,Gujarati,Unit Test,19.0,25,Term 2
+1001,Social Science,Unit Test,20.0,25,Term 2
+1001,Maths,Mid Term,45.0,50,Term 2
+1001,Science,Mid Term,39.0,50,Term 2
+1001,English,Mid Term,38.0,50,Term 2
+1001,Gujarati,Mid Term,38.0,50,Term 2
+1001,Social Science,Mid Term,38.0,50,Term 2
+1001,Maths,Unit Test,19.0,25,Term 3
+1001,Science,Unit Test,20.0,25,Term 3
+1001,English,Unit Test,20.0,25,Term 3
+1001,Gujarati,Unit Test,18.0,25,Term 3
+1001,Social Science,Unit Test,22.0,25,Term 3
+1001,Maths,Final,77.0,100,Term 3
+1001,Science,Final,90.0,100,Term 3
+1001,English,Final,63.0,100,Term 3
+1001,Gujarati,Final,75.0,100,Term 3
+1001,Social Science,Final,88.0,100,Term 3
+1002,Maths,Unit Test,13.0,25,Term 1
+1002,Science,Unit Test,15.0,25,Term 1
+1002,English,Unit Test,12.0,25,Term 1
+1002,Gujarati,Unit Test,13.0,25,Term 1
+1002,Social Science,Unit Test,11.0,25,Term 1
+1002,Maths,Mid Term,21.0,50,Term 1
+1002,Science,Mid Term,17.0,50,Term 1
+1002,English,Mid Term,30.0,50,Term 1
+1002,Gujarati,Mid Term,32.0,50,Term 1
+1002,Social Science,Mid Term,27.0,50,Term 1
+1002,Maths,Unit Test,12.0,25,Term 2
+1002,Science,Unit Test,12.0,25,Term 2
+1002,English,Unit Test,12.0,25,Term 2
+1002,Gujarati,Unit Test,9.0,25,Term 2
+1002,Social Science,Unit Test,14.0,25,Term 2
+1002,Maths,Mid Term,28.0,50,Term 2
+1002,Science,Mid Term,23.0,50,Term 2
+1002,English,Mid Term,25.0,50,Term 2
+1002,Gujarati,Mid Term,28.0,50,Term 2
+1002,Social Science,Mid Term,31.0,50,Term 2
+1002,Maths,Unit Test,14.0,25,Term 3
+1002,Science,Unit Test,13.0,25,Term 3
+1002,English,Unit Test,15.0,25,Term 3
+1002,Gujarati,Unit Test,9.0,25,Term 3
+1002,Social Science,Unit Test,16.0,25,Term 3
+1002,Maths,Final,62.0,100,Term 3
+1002,Science,Final,52.0,100,Term 3
+1002,English,Final,54.0,100,Term 3
+1002,Gujarati,Final,68.0,100,Term 3
+1002,Social Science,Final,63.0,100,Term 3
+1003,Maths,Unit Test,19.0,25,Term 1
+1003,Science,Unit Test,12.0,25,Term 1
+1003,English,Unit Test,17.0,25,Term 1
+1003,Gujarati,Unit Test,18.0,25,Term 1
+1003,Social Science,Unit Test,16.0,25,Term 1
+1003,Maths,Mid Term,38.0,50,Term 1
+1003,Science,Mid Term,33.0,50,Term 1
+1003,English,Mid Term,41.0,50,Term 1
+1003,Gujarati,Mid Term,29.0,50,Term 1
+1003,Social Science,Mid Term,32.0,50,Term 1
+1003,Maths,Unit Test,21.0,25,Term 2
+1003,Science,Unit Test,17.0,25,Term 2
+1003,English,Unit Test,13.0,25,Term 2
+1003,Gujarati,Unit Test,16.0,25,Term 2
+1003,Social Science,Unit Test,15.0,25,Term 2
+1003,Maths,Mid Term,36.0,50,Term 2
+1003,Science,Mid Term,37.0,50,Term 2
+1003,English,Mid Term,42.0,50,Term 2
+1003,Gujarati,Mid Term,37.0,50,Term 2
+1003,Social Science,Mid Term,38.0,50,Term 2
+1003,Maths,Unit Test,18.0,25,Term 3
+1003,Science,Unit Test,20.0,25,Term 3
+1003,English,Unit Test,19.0,25,Term 3
+1003,Gujarati,Unit Test,20.0,25,Term 3
+1003,Social Science,Unit Test,16.0,25,Term 3
+1003,Maths,Final,82.0,100,Term 3
+1003,Science,Final,75.0,100,Term 3
+1003,English,Final,73.0,100,Term 3
+1003,Gujarati,Final,67.0,100,Term 3
+1003,Social Science,Final,89.0,100,Term 3
+1004,Maths,Unit Test,15.0,25,Term 1
+1004,Science,Unit Test,23.0,25,Term 1
+1004,English,Unit Test,17.0,25,Term 1
+1004,Gujarati,Unit Test,18.0,25,Term 1
+1004,Social Science,Unit Test,21.0,25,Term 1
+1004,Maths,Mid Term,40.0,50,Term 1
+1004,Science,Mid Term,36.0,50,Term 1
+1004,English,Mid Term,34.0,50,Term 1
+1004,Gujarati,Mid Term,38.0,50,Term 1
+1004,Social Science,Mid Term,43.0,50,Term 1
+1004,Maths,Unit Test,19.0,25,Term 2
+1004,Science,Unit Test,18.0,25,Term 2
+1004,English,Unit Test,20.0,25,Term 2
+1004,Gujarati,Unit Test,22.0,25,Term 2
+1004,Social Science,Unit Test,19.0,25,Term 2
+1004,Maths,Mid Term,36.0,50,Term 2
+1004,Science,Mid Term,50.0,50,Term 2
+1004,English,Mid Term,35.0,50,Term 2
+1004,Gujarati,Mid Term,47.0,50,Term 2
+1004,Social Science,Mid Term,41.0,50,Term 2
+1004,Maths,Unit Test,20.0,25,Term 3
+1004,Science,Unit Test,20.0,25,Term 3
+1004,English,Unit Test,18.0,25,Term 3
+1004,Gujarati,Unit Test,20.0,25,Term 3
+1004,Social Science,Unit Test,22.0,25,Term 3
+1004,Maths,Final,90.0,100,Term 3
+1004,Science,Final,90.0,100,Term 3
+1004,English,Final,86.0,100,Term 3
+1004,Gujarati,Final,81.0,100,Term 3
+1004,Social Science,Final,93.0,100,Term 3
+1005,Maths,Unit Test,12.0,25,Term 1
+1005,Science,Unit Test,17.0,25,Term 1
+1005,English,Unit Test,12.0,25,Term 1
+1005,Gujarati,Unit Test,9.0,25,Term 1
+1005,Social Science,Unit Test,,25,Term 1
+1005,Maths,Mid Term,15.0,50,Term 1
+1005,Science,Mid Term,22.0,50,Term 1
+1005,English,Mid Term,34.0,50,Term 1
+1005,Gujarati,Mid Term,32.0,50,Term 1
+1005,Social Science,Mid Term,25.0,50,Term 1
+1005,Maths,Unit Test,19.0,25,Term 2
+1005,Science,Unit Test,13.0,25,Term 2
+1005,English,Unit Test,12.0,25,Term 2
+1005,Gujarati,Unit Test,13.0,25,Term 2
+1005,Social Science,Unit Test,15.0,25,Term 2
+1005,Maths,Mid Term,22.0,50,Term 2
+1005,Science,Mid Term,33.0,50,Term 2
+1005,English,Mid Term,30.0,50,Term 2
+1005,Gujarati,Mid Term,22.0,50,Term 2
+1005,Social Science,Mid Term,26.0,50,Term 2
+1005,Maths,Unit Test,19.0,25,Term 3
+1005,Science,Unit Test,17.0,25,Term 3
+1005,English,Unit Test,15.0,25,Term 3
+1005,Gujarati,Unit Test,14.0,25,Term 3
+1005,Social Science,Unit Test,13.0,25,Term 3
+1005,Maths,Final,52.0,100,Term 3
+1005,Science,Final,60.0,100,Term 3
+1005,English,Final,61.0,100,Term 3
+1005,Gujarati,Final,54.0,100,Term 3
+1005,Social Science,Final,40.0,100,Term 3
+1006,Maths,Unit Test,17.0,25,Term 1
+1006,Science,Unit Test,18.0,25,Term 1
+1006,English,Unit Test,22.0,25,Term 1
+1006,Gujarati,Unit Test,17.0,25,Term 1
+1006,Social Science,Unit Test,19.0,25,Term 1
+1006,Maths,Mid Term,38.0,50,Term 1
+1006,Science,Mid Term,33.0,50,Term 1
+1006,English,Mid Term,42.0,50,Term 1
+1006,Gujarati,Mid Term,36.0,50,Term 1
+1006,Social Science,Mid Term,38.0,50,Term 1
+1006,Maths,Unit Test,15.0,25,Term 2
+1006,Science,Unit Test,23.0,25,Term 2
+1006,English,Unit Test,20.0,25,Term 2
+1006,Gujarati,Unit Test,19.0,25,Term 2
+1006,Social Science,Unit Test,17.0,25,Term 2
+1006,Maths,Mid Term,44.0,50,Term 2
+1006,Science,Mid Term,36.0,50,Term 2
+1006,English,Mid Term,34.0,50,Term 2
+1006,Gujarati,Mid Term,29.0,50,Term 2
+1006,Social Science,Mid Term,35.0,50,Term 2
+1006,Maths,Unit Test,24.0,25,Term 3
+1006,Science,Unit Test,19.0,25,Term 3
+1006,English,Unit Test,21.0,25,Term 3
+1006,Gujarati,Unit Test,19.0,25,Term 3
+1006,Social Science,Unit Test,22.0,25,Term 3
+1006,Maths,Final,94.0,100,Term 3
+1006,Science,Final,83.0,100,Term 3
+1006,English,Final,88.0,100,Term 3
+1006,Gujarati,Final,88.0,100,Term 3
+1006,Social Science,Final,99.0,100,Term 3
+1007,Maths,Unit Test,15.0,25,Term 1
+1007,Science,Unit Test,15.0,25,Term 1
+1007,English,Unit Test,14.0,25,Term 1
+1007,Gujarati,Unit Test,17.0,25,Term 1
+1007,Social Science,Unit Test,19.0,25,Term 1
+1007,Maths,Mid Term,33.0,50,Term 1
+1007,Science,Mid Term,30.0,50,Term 1
+1007,English,Mid Term,40.0,50,Term 1
+1007,Gujarati,Mid Term,36.0,50,Term 1
+1007,Social Science,Mid Term,38.0,50,Term 1
+1007,Maths,Unit Test,23.0,25,Term 2
+1007,Science,Unit Test,15.0,25,Term 2
+1007,English,Unit Test,21.0,25,Term 2
+1007,Gujarati,Unit Test,19.0,25,Term 2
+1007,Social Science,Unit Test,16.0,25,Term 2
+1007,Maths,Mid Term,33.0,50,Term 2
+1007,Science,Mid Term,31.0,50,Term 2
+1007,English,Mid Term,35.0,50,Term 2
+1007,Gujarati,Mid Term,37.0,50,Term 2
+1007,Social Science,Mid Term,36.0,50,Term 2
+1007,Maths,Unit Test,16.0,25,Term 3
+1007,Science,Unit Test,14.0,25,Term 3
+1007,English,Unit Test,18.0,25,Term 3
+1007,Gujarati,Unit Test,19.0,25,Term 3
+1007,Social Science,Unit Test,16.0,25,Term 3
+1007,Maths,Final,93.0,100,Term 3
+1007,Science,Final,76.0,100,Term 3
+1007,English,Final,72.0,100,Term 3
+1007,Gujarati,Final,86.0,100,Term 3
+1007,Social Science,Final,75.0,100,Term 3
+1008,Maths,Unit Test,14.0,25,Term 1
+1008,Science,Unit Test,15.0,25,Term 1
+1008,English,Unit Test,17.0,25,Term 1
+1008,Gujarati,Unit Test,14.0,25,Term 1
+1008,Social Science,Unit Test,17.0,25,Term 1
+1008,Maths,Mid Term,32.0,50,Term 1
+1008,Science,Mid Term,35.0,50,Term 1
+1008,English,Mid Term,30.0,50,Term 1
+1008,Gujarati,Mid Term,37.0,50,Term 1
+1008,Social Science,Mid Term,34.0,50,Term 1
+1008,Maths,Unit Test,12.0,25,Term 2
+1008,Science,Unit Test,16.0,25,Term 2
+1008,English,Unit Test,14.0,25,Term 2
+1008,Gujarati,Unit Test,11.0,25,Term 2
+1008,Social Science,Unit Test,16.0,25,Term 2
+1008,Maths,Mid Term,30.0,50,Term 2
+1008,Science,Mid Term,22.0,50,Term 2
+1008,English,Mid Term,38.0,50,Term 2
+1008,Gujarati,Mid Term,39.0,50,Term 2
+1008,Social Science,Mid Term,30.0,50,Term 2
+1008,Maths,Unit Test,16.0,25,Term 3
+1008,Science,Unit Test,16.0,25,Term 3
+1008,English,Unit Test,20.0,25,Term 3
+1008,Gujarati,Unit Test,15.0,25,Term 3
+1008,Social Science,Unit Test,16.0,25,Term 3
+1008,Maths,Final,61.0,100,Term 3
+1008,Science,Final,64.0,100,Term 3
+1008,English,Final,56.0,100,Term 3
+1008,Gujarati,Final,74.0,100,Term 3
+1008,Social Science,Final,82.0,100,Term 3
+1009,Maths,Unit Test,14.0,25,Term 1
+1009,Science,Unit Test,13.0,25,Term 1
+1009,English,Unit Test,14.0,25,Term 1
+1009,Gujarati,Unit Test,7.0,25,Term 1
+1009,Social Science,Unit Test,14.0,25,Term 1
+1009,Maths,Mid Term,21.0,50,Term 1
+1009,Science,Mid Term,26.0,50,Term 1
+1009,English,Mid Term,24.0,50,Term 1
+1009,Gujarati,Mid Term,16.0,50,Term 1
+1009,Social Science,Mid Term,20.0,50,Term 1
+1009,Maths,Unit Test,14.0,25,Term 2
+1009,Science,Unit Test,10.0,25,Term 2
+1009,English,Unit Test,9.0,25,Term 2
+1009,Gujarati,Unit Test,13.0,25,Term 2
+1009,Social Science,Unit Test,6.0,25,Term 2
+1009,Maths,Mid Term,23.0,50,Term 2
+1009,Science,Mid Term,16.0,50,Term 2
+1009,English,Mid Term,22.0,50,Term 2
+1009,Gujarati,Mid Term,30.0,50,Term 2
+1009,Social Science,Mid Term,22.0,50,Term 2
+1009,Maths,Unit Test,11.0,25,Term 3
+1009,Science,Unit Test,14.0,25,Term 3
+1009,English,Unit Test,12.0,25,Term 3
+1009,Gujarati,Unit Test,10.0,25,Term 3
+1009,Social Science,Unit Test,16.0,25,Term 3
+1009,Maths,Final,50.0,100,Term 3
+1009,Science,Final,51.0,100,Term 3
+1009,English,Final,62.0,100,Term 3
+1009,Gujarati,Final,47.0,100,Term 3
+1009,Social Science,Final,50.0,100,Term 3
+1010,Maths,Unit Test,14.0,25,Term 1
+1010,Science,Unit Test,9.0,25,Term 1
+1010,English,Unit Test,11.0,25,Term 1
+1010,Gujarati,Unit Test,9.0,25,Term 1
+1010,Social Science,Unit Test,10.0,25,Term 1
+1010,Maths,Mid Term,25.0,50,Term 1
+1010,Science,Mid Term,19.0,50,Term 1
+1010,English,Mid Term,13.0,50,Term 1
+1010,Gujarati,Mid Term,30.0,50,Term 1
+1010,Social Science,Mid Term,15.0,50,Term 1
+1010,Maths,Unit Test,12.0,25,Term 2
+1010,Science,Unit Test,10.0,25,Term 2
+1010,English,Unit Test,13.0,25,Term 2
+1010,Gujarati,Unit Test,8.0,25,Term 2
+1010,Social Science,Unit Test,9.0,25,Term 2
+1010,Maths,Mid Term,26.0,50,Term 2
+1010,Science,Mid Term,26.0,50,Term 2
+1010,English,Mid Term,23.0,50,Term 2
+1010,Gujarati,Mid Term,28.0,50,Term 2
+1010,Social Science,Mid Term,28.0,50,Term 2
+1010,Maths,Unit Test,9.0,25,Term 3
+1010,Science,Unit Test,12.0,25,Term 3
+1010,English,Unit Test,11.0,25,Term 3
+1010,Gujarati,Unit Test,16.0,25,Term 3
+1010,Social Science,Unit Test,8.0,25,Term 3
+1010,Maths,Final,57.0,100,Term 3
+1010,Science,Final,59.0,100,Term 3
+1010,English,Final,44.0,100,Term 3
+1010,Gujarati,Final,59.0,100,Term 3
+1010,Social Science,Final,44.0,100,Term 3
+1011,Maths,Unit Test,25.0,25,Term 1
+1011,Science,Unit Test,17.0,25,Term 1
+1011,English,Unit Test,22.0,25,Term 1
+1011,Gujarati,Unit Test,22.0,25,Term 1
+1011,Social Science,Unit Test,19.0,25,Term 1
+1011,Maths,Mid Term,43.0,50,Term 1
+1011,Science,Mid Term,36.0,50,Term 1
+1011,English,Mid Term,42.0,50,Term 1
+1011,Gujarati,Mid Term,47.0,50,Term 1
+1011,Social Science,Mid Term,41.0,50,Term 1
+1011,Maths,Unit Test,20.0,25,Term 2
+1011,Science,Unit Test,19.0,25,Term 2
+1011,English,Unit Test,25.0,25,Term 2
+1011,Gujarati,Unit Test,23.0,25,Term 2
+1011,Social Science,Unit Test,22.0,25,Term 2
+1011,Maths,Mid Term,40.0,50,Term 2
+1011,Science,Mid Term,45.0,50,Term 2
+1011,English,Mid Term,44.0,50,Term 2
+1011,Gujarati,Mid Term,48.0,50,Term 2
+1011,Social Science,Mid Term,40.0,50,Term 2
+1011,Maths,Unit Test,24.0,25,Term 3
+1011,Science,Unit Test,25.0,25,Term 3
+1011,English,Unit Test,24.0,25,Term 3
+1011,Gujarati,Unit Test,19.0,25,Term 3
+1011,Social Science,Unit Test,25.0,25,Term 3
+1011,Maths,Final,89.0,100,Term 3
+1011,Science,Final,87.0,100,Term 3
+1011,English,Final,97.0,100,Term 3
+1011,Gujarati,Final,78.0,100,Term 3
+1011,Social Science,Final,64.0,100,Term 3
+1012,Maths,Unit Test,17.0,25,Term 1
+1012,Science,Unit Test,20.0,25,Term 1
+1012,English,Unit Test,21.0,25,Term 1
+1012,Gujarati,Unit Test,15.0,25,Term 1
+1012,Social Science,Unit Test,14.0,25,Term 1
+1012,Maths,Mid Term,33.0,50,Term 1
+1012,Science,Mid Term,39.0,50,Term 1
+1012,English,Mid Term,25.0,50,Term 1
+1012,Gujarati,Mid Term,31.0,50,Term 1
+1012,Social Science,Mid Term,36.0,50,Term 1
+1012,Maths,Unit Test,16.0,25,Term 2
+1012,Science,Unit Test,18.0,25,Term 2
+1012,English,Unit Test,16.0,25,Term 2
+1012,Gujarati,Unit Test,14.0,25,Term 2
+1012,Social Science,Unit Test,17.0,25,Term 2
+1012,Maths,Mid Term,27.0,50,Term 2
+1012,Science,Mid Term,49.0,50,Term 2
+1012,English,Mid Term,30.0,50,Term 2
+1012,Gujarati,Mid Term,26.0,50,Term 2
+1012,Social Science,Mid Term,34.0,50,Term 2
+1012,Maths,Unit Test,16.0,25,Term 3
+1012,Science,Unit Test,17.0,25,Term 3
+1012,English,Unit Test,21.0,25,Term 3
+1012,Gujarati,Unit Test,20.0,25,Term 3
+1012,Social Science,Unit Test,20.0,25,Term 3
+1012,Maths,Final,70.0,100,Term 3
+1012,Science,Final,74.0,100,Term 3
+1012,English,Final,84.0,100,Term 3
+1012,Gujarati,Final,,100,Term 3
+1012,Social Science,Final,77.0,100,Term 3
+1013,Maths,Unit Test,17.0,25,Term 1
+1013,Science,Unit Test,21.0,25,Term 1
+1013,English,Unit Test,18.0,25,Term 1
+1013,Gujarati,Unit Test,20.0,25,Term 1
+1013,Social Science,Unit Test,16.0,25,Term 1
+1013,Maths,Mid Term,37.0,50,Term 1
+1013,Science,Mid Term,36.0,50,Term 1
+1013,English,Mid Term,41.0,50,Term 1
+1013,Gujarati,Mid Term,36.0,50,Term 1
+1013,Social Science,Mid Term,49.0,50,Term 1
+1013,Maths,Unit Test,22.0,25,Term 2
+1013,Science,Unit Test,20.0,25,Term 2
+1013,English,Unit Test,19.0,25,Term 2
+1013,Gujarati,Unit Test,19.0,25,Term 2
+1013,Social Science,Unit Test,24.0,25,Term 2
+1013,Maths,Mid Term,36.0,50,Term 2
+1013,Science,Mid Term,36.0,50,Term 2
+1013,English,Mid Term,36.0,50,Term 2
+1013,Gujarati,Mid Term,39.0,50,Term 2
+1013,Social Science,Mid Term,44.0,50,Term 2
+1013,Maths,Unit Test,19.0,25,Term 3
+1013,Science,Unit Test,20.0,25,Term 3
+1013,English,Unit Test,22.0,25,Term 3
+1013,Gujarati,Unit Test,15.0,25,Term 3
+1013,Social Science,Unit Test,16.0,25,Term 3
+1013,Maths,Final,76.0,100,Term 3
+1013,Science,Final,62.0,100,Term 3
+1013,English,Final,83.0,100,Term 3
+1013,Gujarati,Final,86.0,100,Term 3
+1013,Social Science,Final,59.0,100,Term 3
+1014,Maths,Unit Test,7.0,25,Term 1
+1014,Science,Unit Test,9.0,25,Term 1
+1014,English,Unit Test,7.0,25,Term 1
+1014,Gujarati,Unit Test,16.0,25,Term 1
+1014,Social Science,Unit Test,13.0,25,Term 1
+1014,Maths,Mid Term,30.0,50,Term 1
+1014,Science,Mid Term,25.0,50,Term 1
+1014,English,Mid Term,20.0,50,Term 1
+1014,Gujarati,Mid Term,22.0,50,Term 1
+1014,Social Science,Mid Term,19.0,50,Term 1
+1014,Maths,Unit Test,10.0,25,Term 2
+1014,Science,Unit Test,8.0,25,Term 2
+1014,English,Unit Test,13.0,25,Term 2
+1014,Gujarati,Unit Test,9.0,25,Term 2
+1014,Social Science,Unit Test,15.0,25,Term 2
+1014,Maths,Mid Term,26.0,50,Term 2
+1014,Science,Mid Term,23.0,50,Term 2
+1014,English,Mid Term,23.0,50,Term 2
+1014,Gujarati,Mid Term,24.0,50,Term 2
+1014,Social Science,Mid Term,24.0,50,Term 2
+1014,Maths,Unit Test,10.0,25,Term 3
+1014,Science,Unit Test,14.0,25,Term 3
+1014,English,Unit Test,10.0,25,Term 3
+1014,Gujarati,Unit Test,14.0,25,Term 3
+1014,Social Science,Unit Test,15.0,25,Term 3
+1014,Maths,Final,43.0,100,Term 3
+1014,Science,Final,54.0,100,Term 3
+1014,English,Final,56.0,100,Term 3
+1014,Gujarati,Final,36.0,100,Term 3
+1014,Social Science,Final,48.0,100,Term 3
+1015,Maths,Unit Test,5.0,25,Term 1
+1015,Science,Unit Test,10.0,25,Term 1
+1015,English,Unit Test,6.0,25,Term 1
+1015,Gujarati,Unit Test,11.0,25,Term 1
+1015,Social Science,Unit Test,6.0,25,Term 1
+1015,Maths,Mid Term,17.0,50,Term 1
+1015,Science,Mid Term,22.0,50,Term 1
+1015,English,Mid Term,22.0,50,Term 1
+1015,Gujarati,Mid Term,17.0,50,Term 1
+1015,Social Science,Mid Term,10.0,50,Term 1
+1015,Maths,Unit Test,11.0,25,Term 2
+1015,Science,Unit Test,6.0,25,Term 2
+1015,English,Unit Test,8.0,25,Term 2
+1015,Gujarati,Unit Test,8.0,25,Term 2
+1015,Social Science,Unit Test,12.0,25,Term 2
+1015,Maths,Mid Term,17.0,50,Term 2
+1015,Science,Mid Term,24.0,50,Term 2
+1015,English,Mid Term,17.0,50,Term 2
+1015,Gujarati,Mid Term,22.0,50,Term 2
+1015,Social Science,Mid Term,18.0,50,Term 2
+1015,Maths,Unit Test,13.0,25,Term 3
+1015,Science,Unit Test,12.0,25,Term 3
+1015,English,Unit Test,8.0,25,Term 3
+1015,Gujarati,Unit Test,9.0,25,Term 3
+1015,Social Science,Unit Test,10.0,25,Term 3
+1015,Maths,Final,41.0,100,Term 3
+1015,Science,Final,51.0,100,Term 3
+1015,English,Final,34.0,100,Term 3
+1015,Gujarati,Final,38.0,100,Term 3
+1015,Social Science,Final,25.0,100,Term 3
+1016,Maths,Unit Test,17.0,25,Term 1
+1016,Science,Unit Test,17.0,25,Term 1
+1016,English,Unit Test,,25,Term 1
+1016,Gujarati,Unit Test,20.0,25,Term 1
+1016,Social Science,Unit Test,17.0,25,Term 1
+1016,Maths,Mid Term,42.0,50,Term 1
+1016,Science,Mid Term,30.0,50,Term 1
+1016,English,Mid Term,39.0,50,Term 1
+1016,Gujarati,Mid Term,25.0,50,Term 1
+1016,Social Science,Mid Term,49.0,50,Term 1
+1016,Maths,Unit Test,16.0,25,Term 2
+1016,Science,Unit Test,17.0,25,Term 2
+1016,English,Unit Test,16.0,25,Term 2
+1016,Gujarati,Unit Test,18.0,25,Term 2
+1016,Social Science,Unit Test,18.0,25,Term 2
+1016,Maths,Mid Term,43.0,50,Term 2
+1016,Science,Mid Term,32.0,50,Term 2
+1016,English,Mid Term,43.0,50,Term 2
+1016,Gujarati,Mid Term,43.0,50,Term 2
+1016,Social Science,Mid Term,33.0,50,Term 2
+1016,Maths,Unit Test,20.0,25,Term 3
+1016,Science,Unit Test,22.0,25,Term 3
+1016,English,Unit Test,18.0,25,Term 3
+1016,Gujarati,Unit Test,22.0,25,Term 3
+1016,Social Science,Unit Test,18.0,25,Term 3
+1016,Maths,Final,60.0,100,Term 3
+1016,Science,Final,92.0,100,Term 3
+1016,English,Final,71.0,100,Term 3
+1016,Gujarati,Final,70.0,100,Term 3
+1016,Social Science,Final,82.0,100,Term 3
+1017,Maths,Unit Test,18.0,25,Term 1
+1017,Science,Unit Test,15.0,25,Term 1
+1017,English,Unit Test,15.0,25,Term 1
+1017,Gujarati,Unit Test,16.0,25,Term 1
+1017,Social Science,Unit Test,15.0,25,Term 1
+1017,Maths,Mid Term,35.0,50,Term 1
+1017,Science,Mid Term,26.0,50,Term 1
+1017,English,Mid Term,28.0,50,Term 1
+1017,Gujarati,Mid Term,26.0,50,Term 1
+1017,Social Science,Mid Term,32.0,50,Term 1
+1017,Maths,Unit Test,15.0,25,Term 2
+1017,Science,Unit Test,12.0,25,Term 2
+1017,English,Unit Test,15.0,25,Term 2
+1017,Gujarati,Unit Test,16.0,25,Term 2
+1017,Social Science,Unit Test,14.0,25,Term 2
+1017,Maths,Mid Term,31.0,50,Term 2
+1017,Science,Mid Term,27.0,50,Term 2
+1017,English,Mid Term,35.0,50,Term 2
+1017,Gujarati,Mid Term,32.0,50,Term 2
+1017,Social Science,Mid Term,22.0,50,Term 2
+1017,Maths,Unit Test,13.0,25,Term 3
+1017,Science,Unit Test,18.0,25,Term 3
+1017,English,Unit Test,19.0,25,Term 3
+1017,Gujarati,Unit Test,16.0,25,Term 3
+1017,Social Science,Unit Test,15.0,25,Term 3
+1017,Maths,Final,61.0,100,Term 3
+1017,Science,Final,73.0,100,Term 3
+1017,English,Final,49.0,100,Term 3
+1017,Gujarati,Final,67.0,100,Term 3
+1017,Social Science,Final,48.0,100,Term 3
+1018,Maths,Unit Test,7.0,25,Term 1
+1018,Science,Unit Test,15.0,25,Term 1
+1018,English,Unit Test,10.0,25,Term 1
+1018,Gujarati,Unit Test,14.0,25,Term 1
+1018,Social Science,Unit Test,8.0,25,Term 1
+1018,Maths,Mid Term,25.0,50,Term 1
+1018,Science,Mid Term,34.0,50,Term 1
+1018,English,Mid Term,27.0,50,Term 1
+1018,Gujarati,Mid Term,29.0,50,Term 1
+1018,Social Science,Mid Term,27.0,50,Term 1
+1018,Maths,Unit Test,10.0,25,Term 2
+1018,Science,Unit Test,10.0,25,Term 2
+1018,English,Unit Test,13.0,25,Term 2
+1018,Gujarati,Unit Test,13.0,25,Term 2
+1018,Social Science,Unit Test,10.0,25,Term 2
+1018,Maths,Mid Term,23.0,50,Term 2
+1018,Science,Mid Term,17.0,50,Term 2
+1018,English,Mid Term,28.0,50,Term 2
+1018,Gujarati,Mid Term,22.0,50,Term 2
+1018,Social Science,Mid Term,24.0,50,Term 2
+1018,Maths,Unit Test,12.0,25,Term 3
+1018,Science,Unit Test,14.0,25,Term 3
+1018,English,Unit Test,13.0,25,Term 3
+1018,Gujarati,Unit Test,12.0,25,Term 3
+1018,Social Science,Unit Test,12.0,25,Term 3
+1018,Maths,Final,57.0,100,Term 3
+1018,Science,Final,53.0,100,Term 3
+1018,English,Final,36.0,100,Term 3
+1018,Gujarati,Final,51.0,100,Term 3
+1018,Social Science,Final,43.0,100,Term 3
+1019,Maths,Unit Test,20.0,25,Term 1
+1019,Science,Unit Test,20.0,25,Term 1
+1019,English,Unit Test,20.0,25,Term 1
+1019,Gujarati,Unit Test,19.0,25,Term 1
+1019,Social Science,Unit Test,19.0,25,Term 1
+1019,Maths,Mid Term,39.0,50,Term 1
+1019,Science,Mid Term,31.0,50,Term 1
+1019,English,Mid Term,42.0,50,Term 1
+1019,Gujarati,Mid Term,27.0,50,Term 1
+1019,Social Science,Mid Term,32.0,50,Term 1
+1019,Maths,Unit Test,20.0,25,Term 2
+1019,Science,Unit Test,18.0,25,Term 2
+1019,English,Unit Test,21.0,25,Term 2
+1019,Gujarati,Unit Test,19.0,25,Term 2
+1019,Social Science,Unit Test,22.0,25,Term 2
+1019,Maths,Mid Term,32.0,50,Term 2
+1019,Science,Mid Term,41.0,50,Term 2
+1019,English,Mid Term,44.0,50,Term 2
+1019,Gujarati,Mid Term,33.0,50,Term 2
+1019,Social Science,Mid Term,37.0,50,Term 2
+1019,Maths,Unit Test,19.0,25,Term 3
+1019,Science,Unit Test,20.0,25,Term 3
+1019,English,Unit Test,23.0,25,Term 3
+1019,Gujarati,Unit Test,,25,Term 3
+1019,Social Science,Unit Test,17.0,25,Term 3
+1019,Maths,Final,95.0,100,Term 3
+1019,Science,Final,80.0,100,Term 3
+1019,English,Final,84.0,100,Term 3
+1019,Gujarati,Final,66.0,100,Term 3
+1019,Social Science,Final,79.0,100,Term 3
+1020,Maths,Unit Test,11.0,25,Term 1
+1020,Science,Unit Test,13.0,25,Term 1
+1020,English,Unit Test,12.0,25,Term 1
+1020,Gujarati,Unit Test,22.0,25,Term 1
+1020,Social Science,Unit Test,9.0,25,Term 1
+1020,Maths,Mid Term,31.0,50,Term 1
+1020,Science,Mid Term,33.0,50,Term 1
+1020,English,Mid Term,26.0,50,Term 1
+1020,Gujarati,Mid Term,24.0,50,Term 1
+1020,Social Science,Mid Term,30.0,50,Term 1
+1020,Maths,Unit Test,15.0,25,Term 2
+1020,Science,Unit Test,15.0,25,Term 2
+1020,English,Unit Test,12.0,25,Term 2
+1020,Gujarati,Unit Test,16.0,25,Term 2
+1020,Social Science,Unit Test,13.0,25,Term 2
+1020,Maths,Mid Term,24.0,50,Term 2
+1020,Science,Mid Term,28.0,50,Term 2
+1020,English,Mid Term,27.0,50,Term 2
+1020,Gujarati,Mid Term,31.0,50,Term 2
+1020,Social Science,Mid Term,30.0,50,Term 2
+1020,Maths,Unit Test,18.0,25,Term 3
+1020,Science,Unit Test,17.0,25,Term 3
+1020,English,Unit Test,18.0,25,Term 3
+1020,Gujarati,Unit Test,11.0,25,Term 3
+1020,Social Science,Unit Test,20.0,25,Term 3
+1020,Maths,Final,59.0,100,Term 3
+1020,Science,Final,55.0,100,Term 3
+1020,English,Final,59.0,100,Term 3
+1020,Gujarati,Final,45.0,100,Term 3
+1020,Social Science,Final,57.0,100,Term 3
+1021,Maths,Unit Test,12.0,25,Term 1
+1021,Science,Unit Test,14.0,25,Term 1
+1021,English,Unit Test,12.0,25,Term 1
+1021,Gujarati,Unit Test,13.0,25,Term 1
+1021,Social Science,Unit Test,13.0,25,Term 1
+1021,Maths,Mid Term,28.0,50,Term 1
+1021,Science,Mid Term,19.0,50,Term 1
+1021,English,Mid Term,30.0,50,Term 1
+1021,Gujarati,Mid Term,25.0,50,Term 1
+1021,Social Science,Mid Term,26.0,50,Term 1
+1021,Maths,Unit Test,8.0,25,Term 2
+1021,Science,Unit Test,12.0,25,Term 2
+1021,English,Unit Test,13.0,25,Term 2
+1021,Gujarati,Unit Test,11.0,25,Term 2
+1021,Social Science,Unit Test,13.0,25,Term 2
+1021,Maths,Mid Term,,50,Term 2
+1021,Science,Mid Term,22.0,50,Term 2
+1021,English,Mid Term,31.0,50,Term 2
+1021,Gujarati,Mid Term,22.0,50,Term 2
+1021,Social Science,Mid Term,31.0,50,Term 2
+1021,Maths,Unit Test,17.0,25,Term 3
+1021,Science,Unit Test,12.0,25,Term 3
+1021,English,Unit Test,16.0,25,Term 3
+1021,Gujarati,Unit Test,10.0,25,Term 3
+1021,Social Science,Unit Test,14.0,25,Term 3
+1021,Maths,Final,40.0,100,Term 3
+1021,Science,Final,53.0,100,Term 3
+1021,English,Final,55.0,100,Term 3
+1021,Gujarati,Final,56.0,100,Term 3
+1021,Social Science,Final,37.0,100,Term 3
+1022,Maths,Unit Test,13.0,25,Term 1
+1022,Science,Unit Test,13.0,25,Term 1
+1022,English,Unit Test,13.0,25,Term 1
+1022,Gujarati,Unit Test,7.0,25,Term 1
+1022,Social Science,Unit Test,10.0,25,Term 1
+1022,Maths,Mid Term,32.0,50,Term 1
+1022,Science,Mid Term,24.0,50,Term 1
+1022,English,Mid Term,25.0,50,Term 1
+1022,Gujarati,Mid Term,23.0,50,Term 1
+1022,Social Science,Mid Term,15.0,50,Term 1
+1022,Maths,Unit Test,9.0,25,Term 2
+1022,Science,Unit Test,11.0,25,Term 2
+1022,English,Unit Test,14.0,25,Term 2
+1022,Gujarati,Unit Test,11.0,25,Term 2
+1022,Social Science,Unit Test,10.0,25,Term 2
+1022,Maths,Mid Term,26.0,50,Term 2
+1022,Science,Mid Term,26.0,50,Term 2
+1022,English,Mid Term,20.0,50,Term 2
+1022,Gujarati,Mid Term,34.0,50,Term 2
+1022,Social Science,Mid Term,21.0,50,Term 2
+1022,Maths,Unit Test,15.0,25,Term 3
+1022,Science,Unit Test,13.0,25,Term 3
+1022,English,Unit Test,9.0,25,Term 3
+1022,Gujarati,Unit Test,16.0,25,Term 3
+1022,Social Science,Unit Test,11.0,25,Term 3
+1022,Maths,Final,57.0,100,Term 3
+1022,Science,Final,31.0,100,Term 3
+1022,English,Final,56.0,100,Term 3
+1022,Gujarati,Final,31.0,100,Term 3
+1022,Social Science,Final,73.0,100,Term 3
+1023,Maths,Unit Test,14.0,25,Term 1
+1023,Science,Unit Test,22.0,25,Term 1
+1023,English,Unit Test,23.0,25,Term 1
+1023,Gujarati,Unit Test,22.0,25,Term 1
+1023,Social Science,Unit Test,22.0,25,Term 1
+1023,Maths,Mid Term,35.0,50,Term 1
+1023,Science,Mid Term,38.0,50,Term 1
+1023,English,Mid Term,37.0,50,Term 1
+1023,Gujarati,Mid Term,34.0,50,Term 1
+1023,Social Science,Mid Term,36.0,50,Term 1
+1023,Maths,Unit Test,18.0,25,Term 2
+1023,Science,Unit Test,21.0,25,Term 2
+1023,English,Unit Test,22.0,25,Term 2
+1023,Gujarati,Unit Test,19.0,25,Term 2
+1023,Social Science,Unit Test,18.0,25,Term 2
+1023,Maths,Mid Term,38.0,50,Term 2
+1023,Science,Mid Term,33.0,50,Term 2
+1023,English,Mid Term,33.0,50,Term 2
+1023,Gujarati,Mid Term,33.0,50,Term 2
+1023,Social Science,Mid Term,41.0,50,Term 2
+1023,Maths,Unit Test,20.0,25,Term 3
+1023,Science,Unit Test,17.0,25,Term 3
+1023,English,Unit Test,16.0,25,Term 3
+1023,Gujarati,Unit Test,22.0,25,Term 3
+1023,Social Science,Unit Test,18.0,25,Term 3
+1023,Maths,Final,84.0,100,Term 3
+1023,Science,Final,68.0,100,Term 3
+1023,English,Final,62.0,100,Term 3
+1023,Gujarati,Final,72.0,100,Term 3
+1023,Social Science,Final,77.0,100,Term 3
+1024,Maths,Unit Test,22.0,25,Term 1
+1024,Science,Unit Test,24.0,25,Term 1
+1024,English,Unit Test,25.0,25,Term 1
+1024,Gujarati,Unit Test,25.0,25,Term 1
+1024,Social Science,Unit Test,23.0,25,Term 1
+1024,Maths,Mid Term,38.0,50,Term 1
+1024,Science,Mid Term,48.0,50,Term 1
+1024,English,Mid Term,47.0,50,Term 1
+1024,Gujarati,Mid Term,45.0,50,Term 1
+1024,Social Science,Mid Term,47.0,50,Term 1
+1024,Maths,Unit Test,23.0,25,Term 2
+1024,Science,Unit Test,24.0,25,Term 2
+1024,English,Unit Test,22.0,25,Term 2
+1024,Gujarati,Unit Test,25.0,25,Term 2
+1024,Social Science,Unit Test,23.0,25,Term 2
+1024,Maths,Mid Term,50.0,50,Term 2
+1024,Science,Mid Term,45.0,50,Term 2
+1024,English,Mid Term,43.0,50,Term 2
+1024,Gujarati,Mid Term,49.0,50,Term 2
+1024,Social Science,Mid Term,50.0,50,Term 2
+1024,Maths,Unit Test,21.0,25,Term 3
+1024,Science,Unit Test,25.0,25,Term 3
+1024,English,Unit Test,20.0,25,Term 3
+1024,Gujarati,Unit Test,24.0,25,Term 3
+1024,Social Science,Unit Test,24.0,25,Term 3
+1024,Maths,Final,100.0,100,Term 3
+1024,Science,Final,80.0,100,Term 3
+1024,English,Final,98.0,100,Term 3
+1024,Gujarati,Final,100.0,100,Term 3
+1024,Social Science,Final,88.0,100,Term 3
+1025,Maths,Unit Test,18.0,25,Term 1
+1025,Science,Unit Test,20.0,25,Term 1
+1025,English,Unit Test,18.0,25,Term 1
+1025,Gujarati,Unit Test,17.0,25,Term 1
+1025,Social Science,Unit Test,15.0,25,Term 1
+1025,Maths,Mid Term,37.0,50,Term 1
+1025,Science,Mid Term,28.0,50,Term 1
+1025,English,Mid Term,26.0,50,Term 1
+1025,Gujarati,Mid Term,31.0,50,Term 1
+1025,Social Science,Mid Term,40.0,50,Term 1
+1025,Maths,Unit Test,15.0,25,Term 2
+1025,Science,Unit Test,17.0,25,Term 2
+1025,English,Unit Test,17.0,25,Term 2
+1025,Gujarati,Unit Test,14.0,25,Term 2
+1025,Social Science,Unit Test,17.0,25,Term 2
+1025,Maths,Mid Term,31.0,50,Term 2
+1025,Science,Mid Term,30.0,50,Term 2
+1025,English,Mid Term,33.0,50,Term 2
+1025,Gujarati,Mid Term,27.0,50,Term 2
+1025,Social Science,Mid Term,41.0,50,Term 2
+1025,Maths,Unit Test,16.0,25,Term 3
+1025,Science,Unit Test,17.0,25,Term 3
+1025,English,Unit Test,9.0,25,Term 3
+1025,Gujarati,Unit Test,19.0,25,Term 3
+1025,Social Science,Unit Test,14.0,25,Term 3
+1025,Maths,Final,75.0,100,Term 3
+1025,Science,Final,45.0,100,Term 3
+1025,English,Final,65.0,100,Term 3
+1025,Gujarati,Final,57.0,100,Term 3
+1025,Social Science,Final,66.0,100,Term 3
+1026,Maths,Unit Test,14.0,25,Term 1
+1026,Science,Unit Test,15.0,25,Term 1
+1026,English,Unit Test,14.0,25,Term 1
+1026,Gujarati,Unit Test,9.0,25,Term 1
+1026,Social Science,Unit Test,13.0,25,Term 1
+1026,Maths,Mid Term,24.0,50,Term 1
+1026,Science,Mid Term,33.0,50,Term 1
+1026,English,Mid Term,31.0,50,Term 1
+1026,Gujarati,Mid Term,35.0,50,Term 1
+1026,Social Science,Mid Term,29.0,50,Term 1
+1026,Maths,Unit Test,16.0,25,Term 2
+1026,Science,Unit Test,14.0,25,Term 2
+1026,English,Unit Test,18.0,25,Term 2
+1026,Gujarati,Unit Test,18.0,25,Term 2
+1026,Social Science,Unit Test,13.0,25,Term 2
+1026,Maths,Mid Term,32.0,50,Term 2
+1026,Science,Mid Term,31.0,50,Term 2
+1026,English,Mid Term,36.0,50,Term 2
+1026,Gujarati,Mid Term,31.0,50,Term 2
+1026,Social Science,Mid Term,24.0,50,Term 2
+1026,Maths,Unit Test,12.0,25,Term 3
+1026,Science,Unit Test,14.0,25,Term 3
+1026,English,Unit Test,17.0,25,Term 3
+1026,Gujarati,Unit Test,19.0,25,Term 3
+1026,Social Science,Unit Test,21.0,25,Term 3
+1026,Maths,Final,49.0,100,Term 3
+1026,Science,Final,52.0,100,Term 3
+1026,English,Final,77.0,100,Term 3
+1026,Gujarati,Final,61.0,100,Term 3
+1026,Social Science,Final,47.0,100,Term 3
+1027,Maths,Unit Test,24.0,25,Term 1
+1027,Science,Unit Test,23.0,25,Term 1
+1027,English,Unit Test,25.0,25,Term 1
+1027,Gujarati,Unit Test,21.0,25,Term 1
+1027,Social Science,Unit Test,20.0,25,Term 1
+1027,Maths,Mid Term,49.0,50,Term 1
+1027,Science,Mid Term,40.0,50,Term 1
+1027,English,Mid Term,49.0,50,Term 1
+1027,Gujarati,Mid Term,48.0,50,Term 1
+1027,Social Science,Mid Term,45.0,50,Term 1
+1027,Maths,Unit Test,24.0,25,Term 2
+1027,Science,Unit Test,20.0,25,Term 2
+1027,English,Unit Test,25.0,25,Term 2
+1027,Gujarati,Unit Test,23.0,25,Term 2
+1027,Social Science,Unit Test,25.0,25,Term 2
+1027,Maths,Mid Term,43.0,50,Term 2
+1027,Science,Mid Term,42.0,50,Term 2
+1027,English,Mid Term,44.0,50,Term 2
+1027,Gujarati,Mid Term,41.0,50,Term 2
+1027,Social Science,Mid Term,37.0,50,Term 2
+1027,Maths,Unit Test,20.0,25,Term 3
+1027,Science,Unit Test,22.0,25,Term 3
+1027,English,Unit Test,25.0,25,Term 3
+1027,Gujarati,Unit Test,21.0,25,Term 3
+1027,Social Science,Unit Test,21.0,25,Term 3
+1027,Maths,Final,79.0,100,Term 3
+1027,Science,Final,98.0,100,Term 3
+1027,English,Final,91.0,100,Term 3
+1027,Gujarati,Final,90.0,100,Term 3
+1027,Social Science,Final,97.0,100,Term 3
+1028,Maths,Unit Test,18.0,25,Term 1
+1028,Science,Unit Test,17.0,25,Term 1
+1028,English,Unit Test,17.0,25,Term 1
+1028,Gujarati,Unit Test,20.0,25,Term 1
+1028,Social Science,Unit Test,15.0,25,Term 1
+1028,Maths,Mid Term,36.0,50,Term 1
+1028,Science,Mid Term,40.0,50,Term 1
+1028,English,Mid Term,31.0,50,Term 1
+1028,Gujarati,Mid Term,27.0,50,Term 1
+1028,Social Science,Mid Term,31.0,50,Term 1
+1028,Maths,Unit Test,16.0,25,Term 2
+1028,Science,Unit Test,12.0,25,Term 2
+1028,English,Unit Test,14.0,25,Term 2
+1028,Gujarati,Unit Test,13.0,25,Term 2
+1028,Social Science,Unit Test,13.0,25,Term 2
+1028,Maths,Mid Term,26.0,50,Term 2
+1028,Science,Mid Term,33.0,50,Term 2
+1028,English,Mid Term,42.0,50,Term 2
+1028,Gujarati,Mid Term,35.0,50,Term 2
+1028,Social Science,Mid Term,39.0,50,Term 2
+1028,Maths,Unit Test,18.0,25,Term 3
+1028,Science,Unit Test,20.0,25,Term 3
+1028,English,Unit Test,20.0,25,Term 3
+1028,Gujarati,Unit Test,17.0,25,Term 3
+1028,Social Science,Unit Test,21.0,25,Term 3
+1028,Maths,Final,62.0,100,Term 3
+1028,Science,Final,78.0,100,Term 3
+1028,English,Final,73.0,100,Term 3
+1028,Gujarati,Final,94.0,100,Term 3
+1028,Social Science,Final,65.0,100,Term 3
+1029,Maths,Unit Test,16.0,25,Term 1
+1029,Science,Unit Test,18.0,25,Term 1
+1029,English,Unit Test,21.0,25,Term 1
+1029,Gujarati,Unit Test,18.0,25,Term 1
+1029,Social Science,Unit Test,17.0,25,Term 1
+1029,Maths,Mid Term,27.0,50,Term 1
+1029,Science,Mid Term,,50,Term 1
+1029,English,Mid Term,35.0,50,Term 1
+1029,Gujarati,Mid Term,31.0,50,Term 1
+1029,Social Science,Mid Term,37.0,50,Term 1
+1029,Maths,Unit Test,15.0,25,Term 2
+1029,Science,Unit Test,14.0,25,Term 2
+1029,English,Unit Test,15.0,25,Term 2
+1029,Gujarati,Unit Test,18.0,25,Term 2
+1029,Social Science,Unit Test,22.0,25,Term 2
+1029,Maths,Mid Term,37.0,50,Term 2
+1029,Science,Mid Term,29.0,50,Term 2
+1029,English,Mid Term,33.0,50,Term 2
+1029,Gujarati,Mid Term,49.0,50,Term 2
+1029,Social Science,Mid Term,41.0,50,Term 2
+1029,Maths,Unit Test,18.0,25,Term 3
+1029,Science,Unit Test,18.0,25,Term 3
+1029,English,Unit Test,17.0,25,Term 3
+1029,Gujarati,Unit Test,19.0,25,Term 3
+1029,Social Science,Unit Test,17.0,25,Term 3
+1029,Maths,Final,61.0,100,Term 3
+1029,Science,Final,86.0,100,Term 3
+1029,English,Final,71.0,100,Term 3
+1029,Gujarati,Final,71.0,100,Term 3
+1029,Social Science,Final,72.0,100,Term 3
+1030,Maths,Unit Test,17.0,25,Term 1
+1030,Science,Unit Test,19.0,25,Term 1
+1030,English,Unit Test,21.0,25,Term 1
+1030,Gujarati,Unit Test,20.0,25,Term 1
+1030,Social Science,Unit Test,,25,Term 1
+1030,Maths,Mid Term,42.0,50,Term 1
+1030,Science,Mid Term,34.0,50,Term 1
+1030,English,Mid Term,38.0,50,Term 1
+1030,Gujarati,Mid Term,31.0,50,Term 1
+1030,Social Science,Mid Term,32.0,50,Term 1
+1030,Maths,Unit Test,22.0,25,Term 2
+1030,Science,Unit Test,17.0,25,Term 2
+1030,English,Unit Test,18.0,25,Term 2
+1030,Gujarati,Unit Test,22.0,25,Term 2
+1030,Social Science,Unit Test,25.0,25,Term 2
+1030,Maths,Mid Term,41.0,50,Term 2
+1030,Science,Mid Term,41.0,50,Term 2
+1030,English,Mid Term,34.0,50,Term 2
+1030,Gujarati,Mid Term,44.0,50,Term 2
+1030,Social Science,Mid Term,43.0,50,Term 2
+1030,Maths,Unit Test,14.0,25,Term 3
+1030,Science,Unit Test,21.0,25,Term 3
+1030,English,Unit Test,19.0,25,Term 3
+1030,Gujarati,Unit Test,21.0,25,Term 3
+1030,Social Science,Unit Test,22.0,25,Term 3
+1030,Maths,Final,88.0,100,Term 3
+1030,Science,Final,64.0,100,Term 3
+1030,English,Final,70.0,100,Term 3
+1030,Gujarati,Final,68.0,100,Term 3
+1030,Social Science,Final,87.0,100,Term 3
+1031,Maths,Unit Test,18.0,25,Term 1
+1031,Science,Unit Test,11.0,25,Term 1
+1031,English,Unit Test,17.0,25,Term 1
+1031,Gujarati,Unit Test,18.0,25,Term 1
+1031,Social Science,Unit Test,17.0,25,Term 1
+1031,Maths,Mid Term,34.0,50,Term 1
+1031,Science,Mid Term,25.0,50,Term 1
+1031,English,Mid Term,33.0,50,Term 1
+1031,Gujarati,Mid Term,26.0,50,Term 1
+1031,Social Science,Mid Term,34.0,50,Term 1
+1031,Maths,Unit Test,14.0,25,Term 2
+1031,Science,Unit Test,17.0,25,Term 2
+1031,English,Unit Test,13.0,25,Term 2
+1031,Gujarati,Unit Test,15.0,25,Term 2
+1031,Social Science,Unit Test,13.0,25,Term 2
+1031,Maths,Mid Term,29.0,50,Term 2
+1031,Science,Mid Term,34.0,50,Term 2
+1031,English,Mid Term,38.0,50,Term 2
+1031,Gujarati,Mid Term,29.0,50,Term 2
+1031,Social Science,Mid Term,29.0,50,Term 2
+1031,Maths,Unit Test,16.0,25,Term 3
+1031,Science,Unit Test,18.0,25,Term 3
+1031,English,Unit Test,17.0,25,Term 3
+1031,Gujarati,Unit Test,16.0,25,Term 3
+1031,Social Science,Unit Test,13.0,25,Term 3
+1031,Maths,Final,66.0,100,Term 3
+1031,Science,Final,66.0,100,Term 3
+1031,English,Final,76.0,100,Term 3
+1031,Gujarati,Final,60.0,100,Term 3
+1031,Social Science,Final,58.0,100,Term 3
+1032,Maths,Unit Test,17.0,25,Term 1
+1032,Science,Unit Test,8.0,25,Term 1
+1032,English,Unit Test,7.0,25,Term 1
+1032,Gujarati,Unit Test,15.0,25,Term 1
+1032,Social Science,Unit Test,14.0,25,Term 1
+1032,Maths,Mid Term,26.0,50,Term 1
+1032,Science,Mid Term,24.0,50,Term 1
+1032,English,Mid Term,27.0,50,Term 1
+1032,Gujarati,Mid Term,22.0,50,Term 1
+1032,Social Science,Mid Term,25.0,50,Term 1
+1032,Maths,Unit Test,8.0,25,Term 2
+1032,Science,Unit Test,13.0,25,Term 2
+1032,English,Unit Test,11.0,25,Term 2
+1032,Gujarati,Unit Test,15.0,25,Term 2
+1032,Social Science,Unit Test,14.0,25,Term 2
+1032,Maths,Mid Term,29.0,50,Term 2
+1032,Science,Mid Term,27.0,50,Term 2
+1032,English,Mid Term,31.0,50,Term 2
+1032,Gujarati,Mid Term,18.0,50,Term 2
+1032,Social Science,Mid Term,23.0,50,Term 2
+1032,Maths,Unit Test,11.0,25,Term 3
+1032,Science,Unit Test,11.0,25,Term 3
+1032,English,Unit Test,10.0,25,Term 3
+1032,Gujarati,Unit Test,12.0,25,Term 3
+1032,Social Science,Unit Test,11.0,25,Term 3
+1032,Maths,Final,41.0,100,Term 3
+1032,Science,Final,62.0,100,Term 3
+1032,English,Final,55.0,100,Term 3
+1032,Gujarati,Final,55.0,100,Term 3
+1032,Social Science,Final,31.0,100,Term 3
+1033,Maths,Unit Test,16.0,25,Term 1
+1033,Science,Unit Test,17.0,25,Term 1
+1033,English,Unit Test,18.0,25,Term 1
+1033,Gujarati,Unit Test,18.0,25,Term 1
+1033,Social Science,Unit Test,16.0,25,Term 1
+1033,Maths,Mid Term,31.0,50,Term 1
+1033,Science,Mid Term,29.0,50,Term 1
+1033,English,Mid Term,25.0,50,Term 1
+1033,Gujarati,Mid Term,28.0,50,Term 1
+1033,Social Science,Mid Term,27.0,50,Term 1
+1033,Maths,Unit Test,16.0,25,Term 2
+1033,Science,Unit Test,14.0,25,Term 2
+1033,English,Unit Test,17.0,25,Term 2
+1033,Gujarati,Unit Test,18.0,25,Term 2
+1033,Social Science,Unit Test,14.0,25,Term 2
+1033,Maths,Mid Term,32.0,50,Term 2
+1033,Science,Mid Term,28.0,50,Term 2
+1033,English,Mid Term,30.0,50,Term 2
+1033,Gujarati,Mid Term,29.0,50,Term 2
+1033,Social Science,Mid Term,35.0,50,Term 2
+1033,Maths,Unit Test,17.0,25,Term 3
+1033,Science,Unit Test,13.0,25,Term 3
+1033,English,Unit Test,17.0,25,Term 3
+1033,Gujarati,Unit Test,14.0,25,Term 3
+1033,Social Science,Unit Test,17.0,25,Term 3
+1033,Maths,Final,53.0,100,Term 3
+1033,Science,Final,62.0,100,Term 3
+1033,English,Final,74.0,100,Term 3
+1033,Gujarati,Final,72.0,100,Term 3
+1033,Social Science,Final,52.0,100,Term 3
+1034,Maths,Unit Test,13.0,25,Term 1
+1034,Science,Unit Test,15.0,25,Term 1
+1034,English,Unit Test,14.0,25,Term 1
+1034,Gujarati,Unit Test,13.0,25,Term 1
+1034,Social Science,Unit Test,15.0,25,Term 1
+1034,Maths,Mid Term,38.0,50,Term 1
+1034,Science,Mid Term,28.0,50,Term 1
+1034,English,Mid Term,18.0,50,Term 1
+1034,Gujarati,Mid Term,26.0,50,Term 1
+1034,Social Science,Mid Term,29.0,50,Term 1
+1034,Maths,Unit Test,11.0,25,Term 2
+1034,Science,Unit Test,14.0,25,Term 2
+1034,English,Unit Test,16.0,25,Term 2
+1034,Gujarati,Unit Test,16.0,25,Term 2
+1034,Social Science,Unit Test,14.0,25,Term 2
+1034,Maths,Mid Term,34.0,50,Term 2
+1034,Science,Mid Term,25.0,50,Term 2
+1034,English,Mid Term,24.0,50,Term 2
+1034,Gujarati,Mid Term,21.0,50,Term 2
+1034,Social Science,Mid Term,33.0,50,Term 2
+1034,Maths,Unit Test,12.0,25,Term 3
+1034,Science,Unit Test,15.0,25,Term 3
+1034,English,Unit Test,16.0,25,Term 3
+1034,Gujarati,Unit Test,15.0,25,Term 3
+1034,Social Science,Unit Test,12.0,25,Term 3
+1034,Maths,Final,62.0,100,Term 3
+1034,Science,Final,52.0,100,Term 3
+1034,English,Final,51.0,100,Term 3
+1034,Gujarati,Final,36.0,100,Term 3
+1034,Social Science,Final,72.0,100,Term 3
+1035,Maths,Unit Test,25.0,25,Term 1
+1035,Science,Unit Test,17.0,25,Term 1
+1035,English,Unit Test,22.0,25,Term 1
+1035,Gujarati,Unit Test,19.0,25,Term 1
+1035,Social Science,Unit Test,23.0,25,Term 1
+1035,Maths,Mid Term,46.0,50,Term 1
+1035,Science,Mid Term,46.0,50,Term 1
+1035,English,Mid Term,41.0,50,Term 1
+1035,Gujarati,Mid Term,43.0,50,Term 1
+1035,Social Science,Mid Term,48.0,50,Term 1
+1035,Maths,Unit Test,19.0,25,Term 2
+1035,Science,Unit Test,22.0,25,Term 2
+1035,English,Unit Test,25.0,25,Term 2
+1035,Gujarati,Unit Test,25.0,25,Term 2
+1035,Social Science,Unit Test,23.0,25,Term 2
+1035,Maths,Mid Term,40.0,50,Term 2
+1035,Science,Mid Term,43.0,50,Term 2
+1035,English,Mid Term,44.0,50,Term 2
+1035,Gujarati,Mid Term,39.0,50,Term 2
+1035,Social Science,Mid Term,50.0,50,Term 2
+1035,Maths,Unit Test,21.0,25,Term 3
+1035,Science,Unit Test,23.0,25,Term 3
+1035,English,Unit Test,23.0,25,Term 3
+1035,Gujarati,Unit Test,22.0,25,Term 3
+1035,Social Science,Unit Test,24.0,25,Term 3
+1035,Maths,Final,98.0,100,Term 3
+1035,Science,Final,100.0,100,Term 3
+1035,English,Final,100.0,100,Term 3
+1035,Gujarati,Final,100.0,100,Term 3
+1035,Social Science,Final,81.0,100,Term 3
+1036,Maths,Unit Test,10.0,25,Term 1
+1036,Science,Unit Test,12.0,25,Term 1
+1036,English,Unit Test,11.0,25,Term 1
+1036,Gujarati,Unit Test,8.0,25,Term 1
+1036,Social Science,Unit Test,8.0,25,Term 1
+1036,Maths,Mid Term,14.0,50,Term 1
+1036,Science,Mid Term,20.0,50,Term 1
+1036,English,Mid Term,38.0,50,Term 1
+1036,Gujarati,Mid Term,23.0,50,Term 1
+1036,Social Science,Mid Term,31.0,50,Term 1
+1036,Maths,Unit Test,10.0,25,Term 2
+1036,Science,Unit Test,14.0,25,Term 2
+1036,English,Unit Test,14.0,25,Term 2
+1036,Gujarati,Unit Test,10.0,25,Term 2
+1036,Social Science,Unit Test,13.0,25,Term 2
+1036,Maths,Mid Term,28.0,50,Term 2
+1036,Science,Mid Term,25.0,50,Term 2
+1036,English,Mid Term,,50,Term 2
+1036,Gujarati,Mid Term,24.0,50,Term 2
+1036,Social Science,Mid Term,30.0,50,Term 2
+1036,Maths,Unit Test,10.0,25,Term 3
+1036,Science,Unit Test,8.0,25,Term 3
+1036,English,Unit Test,17.0,25,Term 3
+1036,Gujarati,Unit Test,16.0,25,Term 3
+1036,Social Science,Unit Test,11.0,25,Term 3
+1036,Maths,Final,64.0,100,Term 3
+1036,Science,Final,71.0,100,Term 3
+1036,English,Final,51.0,100,Term 3
+1036,Gujarati,Final,77.0,100,Term 3
+1036,Social Science,Final,61.0,100,Term 3
+1037,Maths,Unit Test,13.0,25,Term 1
+1037,Science,Unit Test,11.0,25,Term 1
+1037,English,Unit Test,12.0,25,Term 1
+1037,Gujarati,Unit Test,16.0,25,Term 1
+1037,Social Science,Unit Test,13.0,25,Term 1
+1037,Maths,Mid Term,31.0,50,Term 1
+1037,Science,Mid Term,19.0,50,Term 1
+1037,English,Mid Term,30.0,50,Term 1
+1037,Gujarati,Mid Term,27.0,50,Term 1
+1037,Social Science,Mid Term,27.0,50,Term 1
+1037,Maths,Unit Test,14.0,25,Term 2
+1037,Science,Unit Test,12.0,25,Term 2
+1037,English,Unit Test,7.0,25,Term 2
+1037,Gujarati,Unit Test,11.0,25,Term 2
+1037,Social Science,Unit Test,14.0,25,Term 2
+1037,Maths,Mid Term,21.0,50,Term 2
+1037,Science,Mid Term,37.0,50,Term 2
+1037,English,Mid Term,22.0,50,Term 2
+1037,Gujarati,Mid Term,34.0,50,Term 2
+1037,Social Science,Mid Term,28.0,50,Term 2
+1037,Maths,Unit Test,14.0,25,Term 3
+1037,Science,Unit Test,13.0,25,Term 3
+1037,English,Unit Test,13.0,25,Term 3
+1037,Gujarati,Unit Test,13.0,25,Term 3
+1037,Social Science,Unit Test,18.0,25,Term 3
+1037,Maths,Final,53.0,100,Term 3
+1037,Science,Final,64.0,100,Term 3
+1037,English,Final,75.0,100,Term 3
+1037,Gujarati,Final,38.0,100,Term 3
+1037,Social Science,Final,55.0,100,Term 3
+1038,Maths,Unit Test,18.0,25,Term 1
+1038,Science,Unit Test,17.0,25,Term 1
+1038,English,Unit Test,17.0,25,Term 1
+1038,Gujarati,Unit Test,14.0,25,Term 1
+1038,Social Science,Unit Test,13.0,25,Term 1
+1038,Maths,Mid Term,23.0,50,Term 1
+1038,Science,Mid Term,35.0,50,Term 1
+1038,English,Mid Term,35.0,50,Term 1
+1038,Gujarati,Mid Term,35.0,50,Term 1
+1038,Social Science,Mid Term,33.0,50,Term 1
+1038,Maths,Unit Test,14.0,25,Term 2
+1038,Science,Unit Test,14.0,25,Term 2
+1038,English,Unit Test,18.0,25,Term 2
+1038,Gujarati,Unit Test,18.0,25,Term 2
+1038,Social Science,Unit Test,23.0,25,Term 2
+1038,Maths,Mid Term,25.0,50,Term 2
+1038,Science,Mid Term,32.0,50,Term 2
+1038,English,Mid Term,29.0,50,Term 2
+1038,Gujarati,Mid Term,28.0,50,Term 2
+1038,Social Science,Mid Term,25.0,50,Term 2
+1038,Maths,Unit Test,18.0,25,Term 3
+1038,Science,Unit Test,16.0,25,Term 3
+1038,English,Unit Test,18.0,25,Term 3
+1038,Gujarati,Unit Test,15.0,25,Term 3
+1038,Social Science,Unit Test,16.0,25,Term 3
+1038,Maths,Final,57.0,100,Term 3
+1038,Science,Final,69.0,100,Term 3
+1038,English,Final,63.0,100,Term 3
+1038,Gujarati,Final,,100,Term 3
+1038,Social Science,Final,80.0,100,Term 3
+1039,Maths,Unit Test,,25,Term 1
+1039,Science,Unit Test,11.0,25,Term 1
+1039,English,Unit Test,8.0,25,Term 1
+1039,Gujarati,Unit Test,8.0,25,Term 1
+1039,Social Science,Unit Test,7.0,25,Term 1
+1039,Maths,Mid Term,17.0,50,Term 1
+1039,Science,Mid Term,17.0,50,Term 1
+1039,English,Mid Term,24.0,50,Term 1
+1039,Gujarati,Mid Term,25.0,50,Term 1
+1039,Social Science,Mid Term,19.0,50,Term 1
+1039,Maths,Unit Test,8.0,25,Term 2
+1039,Science,Unit Test,15.0,25,Term 2
+1039,English,Unit Test,9.0,25,Term 2
+1039,Gujarati,Unit Test,14.0,25,Term 2
+1039,Social Science,Unit Test,12.0,25,Term 2
+1039,Maths,Mid Term,20.0,50,Term 2
+1039,Science,Mid Term,10.0,50,Term 2
+1039,English,Mid Term,17.0,50,Term 2
+1039,Gujarati,Mid Term,18.0,50,Term 2
+1039,Social Science,Mid Term,24.0,50,Term 2
+1039,Maths,Unit Test,10.0,25,Term 3
+1039,Science,Unit Test,12.0,25,Term 3
+1039,English,Unit Test,18.0,25,Term 3
+1039,Gujarati,Unit Test,13.0,25,Term 3
+1039,Social Science,Unit Test,7.0,25,Term 3
+1039,Maths,Final,53.0,100,Term 3
+1039,Science,Final,62.0,100,Term 3
+1039,English,Final,38.0,100,Term 3
+1039,Gujarati,Final,43.0,100,Term 3
+1039,Social Science,Final,50.0,100,Term 3
+1040,Maths,Unit Test,6.0,25,Term 1
+1040,Science,Unit Test,9.0,25,Term 1
+1040,English,Unit Test,10.0,25,Term 1
+1040,Gujarati,Unit Test,10.0,25,Term 1
+1040,Social Science,Unit Test,5.0,25,Term 1
+1040,Maths,Mid Term,12.0,50,Term 1
+1040,Science,Mid Term,23.0,50,Term 1
+1040,English,Mid Term,20.0,50,Term 1
+1040,Gujarati,Mid Term,10.0,50,Term 1
+1040,Social Science,Mid Term,26.0,50,Term 1
+1040,Maths,Unit Test,9.0,25,Term 2
+1040,Science,Unit Test,7.0,25,Term 2
+1040,English,Unit Test,10.0,25,Term 2
+1040,Gujarati,Unit Test,10.0,25,Term 2
+1040,Social Science,Unit Test,11.0,25,Term 2
+1040,Maths,Mid Term,23.0,50,Term 2
+1040,Science,Mid Term,9.0,50,Term 2
+1040,English,Mid Term,18.0,50,Term 2
+1040,Gujarati,Mid Term,28.0,50,Term 2
+1040,Social Science,Mid Term,25.0,50,Term 2
+1040,Maths,Unit Test,12.0,25,Term 3
+1040,Science,Unit Test,5.0,25,Term 3
+1040,English,Unit Test,12.0,25,Term 3
+1040,Gujarati,Unit Test,9.0,25,Term 3
+1040,Social Science,Unit Test,8.0,25,Term 3
+1040,Maths,Final,46.0,100,Term 3
+1040,Science,Final,37.0,100,Term 3
+1040,English,Final,42.0,100,Term 3
+1040,Gujarati,Final,41.0,100,Term 3
+1040,Social Science,Final,48.0,100,Term 3
+1041,Maths,Unit Test,24.0,25,Term 1
+1041,Science,Unit Test,21.0,25,Term 1
+1041,English,Unit Test,23.0,25,Term 1
+1041,Gujarati,Unit Test,25.0,25,Term 1
+1041,Social Science,Unit Test,23.0,25,Term 1
+1041,Maths,Mid Term,34.0,50,Term 1
+1041,Science,Mid Term,45.0,50,Term 1
+1041,English,Mid Term,44.0,50,Term 1
+1041,Gujarati,Mid Term,38.0,50,Term 1
+1041,Social Science,Mid Term,35.0,50,Term 1
+1041,Maths,Unit Test,19.0,25,Term 2
+1041,Science,Unit Test,,25,Term 2
+1041,English,Unit Test,22.0,25,Term 2
+1041,Gujarati,Unit Test,25.0,25,Term 2
+1041,Social Science,Unit Test,25.0,25,Term 2
+1041,Maths,Mid Term,40.0,50,Term 2
+1041,Science,Mid Term,41.0,50,Term 2
+1041,English,Mid Term,45.0,50,Term 2
+1041,Gujarati,Mid Term,41.0,50,Term 2
+1041,Social Science,Mid Term,47.0,50,Term 2
+1041,Maths,Unit Test,24.0,25,Term 3
+1041,Science,Unit Test,20.0,25,Term 3
+1041,English,Unit Test,20.0,25,Term 3
+1041,Gujarati,Unit Test,25.0,25,Term 3
+1041,Social Science,Unit Test,25.0,25,Term 3
+1041,Maths,Final,78.0,100,Term 3
+1041,Science,Final,91.0,100,Term 3
+1041,English,Final,82.0,100,Term 3
+1041,Gujarati,Final,81.0,100,Term 3
+1041,Social Science,Final,89.0,100,Term 3
+1042,Maths,Unit Test,15.0,25,Term 1
+1042,Science,Unit Test,13.0,25,Term 1
+1042,English,Unit Test,11.0,25,Term 1
+1042,Gujarati,Unit Test,12.0,25,Term 1
+1042,Social Science,Unit Test,11.0,25,Term 1
+1042,Maths,Mid Term,20.0,50,Term 1
+1042,Science,Mid Term,18.0,50,Term 1
+1042,English,Mid Term,35.0,50,Term 1
+1042,Gujarati,Mid Term,17.0,50,Term 1
+1042,Social Science,Mid Term,23.0,50,Term 1
+1042,Maths,Unit Test,13.0,25,Term 2
+1042,Science,Unit Test,13.0,25,Term 2
+1042,English,Unit Test,14.0,25,Term 2
+1042,Gujarati,Unit Test,13.0,25,Term 2
+1042,Social Science,Unit Test,11.0,25,Term 2
+1042,Maths,Mid Term,30.0,50,Term 2
+1042,Science,Mid Term,27.0,50,Term 2
+1042,English,Mid Term,22.0,50,Term 2
+1042,Gujarati,Mid Term,30.0,50,Term 2
+1042,Social Science,Mid Term,28.0,50,Term 2
+1042,Maths,Unit Test,13.0,25,Term 3
+1042,Science,Unit Test,13.0,25,Term 3
+1042,English,Unit Test,10.0,25,Term 3
+1042,Gujarati,Unit Test,12.0,25,Term 3
+1042,Social Science,Unit Test,15.0,25,Term 3
+1042,Maths,Final,62.0,100,Term 3
+1042,Science,Final,48.0,100,Term 3
+1042,English,Final,67.0,100,Term 3
+1042,Gujarati,Final,63.0,100,Term 3
+1042,Social Science,Final,42.0,100,Term 3
+1043,Maths,Unit Test,21.0,25,Term 1
+1043,Science,Unit Test,22.0,25,Term 1
+1043,English,Unit Test,22.0,25,Term 1
+1043,Gujarati,Unit Test,20.0,25,Term 1
+1043,Social Science,Unit Test,15.0,25,Term 1
+1043,Maths,Mid Term,45.0,50,Term 1
+1043,Science,Mid Term,43.0,50,Term 1
+1043,English,Mid Term,45.0,50,Term 1
+1043,Gujarati,Mid Term,32.0,50,Term 1
+1043,Social Science,Mid Term,40.0,50,Term 1
+1043,Maths,Unit Test,24.0,25,Term 2
+1043,Science,Unit Test,18.0,25,Term 2
+1043,English,Unit Test,24.0,25,Term 2
+1043,Gujarati,Unit Test,21.0,25,Term 2
+1043,Social Science,Unit Test,22.0,25,Term 2
+1043,Maths,Mid Term,41.0,50,Term 2
+1043,Science,Mid Term,40.0,50,Term 2
+1043,English,Mid Term,44.0,50,Term 2
+1043,Gujarati,Mid Term,42.0,50,Term 2
+1043,Social Science,Mid Term,41.0,50,Term 2
+1043,Maths,Unit Test,20.0,25,Term 3
+1043,Science,Unit Test,23.0,25,Term 3
+1043,English,Unit Test,,25,Term 3
+1043,Gujarati,Unit Test,20.0,25,Term 3
+1043,Social Science,Unit Test,24.0,25,Term 3
+1043,Maths,Final,97.0,100,Term 3
+1043,Science,Final,86.0,100,Term 3
+1043,English,Final,94.0,100,Term 3
+1043,Gujarati,Final,100.0,100,Term 3
+1043,Social Science,Final,76.0,100,Term 3
+1044,Maths,Unit Test,22.0,25,Term 1
+1044,Science,Unit Test,23.0,25,Term 1
+1044,English,Unit Test,20.0,25,Term 1
+1044,Gujarati,Unit Test,23.0,25,Term 1
+1044,Social Science,Unit Test,23.0,25,Term 1
+1044,Maths,Mid Term,44.0,50,Term 1
+1044,Science,Mid Term,43.0,50,Term 1
+1044,English,Mid Term,46.0,50,Term 1
+1044,Gujarati,Mid Term,42.0,50,Term 1
+1044,Social Science,Mid Term,47.0,50,Term 1
+1044,Maths,Unit Test,19.0,25,Term 2
+1044,Science,Unit Test,24.0,25,Term 2
+1044,English,Unit Test,24.0,25,Term 2
+1044,Gujarati,Unit Test,25.0,25,Term 2
+1044,Social Science,Unit Test,19.0,25,Term 2
+1044,Maths,Mid Term,47.0,50,Term 2
+1044,Science,Mid Term,50.0,50,Term 2
+1044,English,Mid Term,41.0,50,Term 2
+1044,Gujarati,Mid Term,38.0,50,Term 2
+1044,Social Science,Mid Term,48.0,50,Term 2
+1044,Maths,Unit Test,23.0,25,Term 3
+1044,Science,Unit Test,22.0,25,Term 3
+1044,English,Unit Test,22.0,25,Term 3
+1044,Gujarati,Unit Test,21.0,25,Term 3
+1044,Social Science,Unit Test,19.0,25,Term 3
+1044,Maths,Final,90.0,100,Term 3
+1044,Science,Final,93.0,100,Term 3
+1044,English,Final,94.0,100,Term 3
+1044,Gujarati,Final,100.0,100,Term 3
+1044,Social Science,Final,79.0,100,Term 3
+1045,Maths,Unit Test,15.0,25,Term 1
+1045,Science,Unit Test,15.0,25,Term 1
+1045,English,Unit Test,18.0,25,Term 1
+1045,Gujarati,Unit Test,10.0,25,Term 1
+1045,Social Science,Unit Test,19.0,25,Term 1
+1045,Maths,Mid Term,31.0,50,Term 1
+1045,Science,Mid Term,29.0,50,Term 1
+1045,English,Mid Term,24.0,50,Term 1
+1045,Gujarati,Mid Term,30.0,50,Term 1
+1045,Social Science,Mid Term,27.0,50,Term 1
+1045,Maths,Unit Test,15.0,25,Term 2
+1045,Science,Unit Test,16.0,25,Term 2
+1045,English,Unit Test,17.0,25,Term 2
+1045,Gujarati,Unit Test,14.0,25,Term 2
+1045,Social Science,Unit Test,17.0,25,Term 2
+1045,Maths,Mid Term,31.0,50,Term 2
+1045,Science,Mid Term,29.0,50,Term 2
+1045,English,Mid Term,32.0,50,Term 2
+1045,Gujarati,Mid Term,35.0,50,Term 2
+1045,Social Science,Mid Term,32.0,50,Term 2
+1045,Maths,Unit Test,15.0,25,Term 3
+1045,Science,Unit Test,16.0,25,Term 3
+1045,English,Unit Test,11.0,25,Term 3
+1045,Gujarati,Unit Test,16.0,25,Term 3
+1045,Social Science,Unit Test,19.0,25,Term 3
+1045,Maths,Final,48.0,100,Term 3
+1045,Science,Final,27.0,100,Term 3
+1045,English,Final,62.0,100,Term 3
+1045,Gujarati,Final,66.0,100,Term 3
+1045,Social Science,Final,66.0,100,Term 3
+1046,Maths,Unit Test,15.0,25,Term 1
+1046,Science,Unit Test,9.0,25,Term 1
+1046,English,Unit Test,,25,Term 1
+1046,Gujarati,Unit Test,11.0,25,Term 1
+1046,Social Science,Unit Test,21.0,25,Term 1
+1046,Maths,Mid Term,34.0,50,Term 1
+1046,Science,Mid Term,33.0,50,Term 1
+1046,English,Mid Term,29.0,50,Term 1
+1046,Gujarati,Mid Term,34.0,50,Term 1
+1046,Social Science,Mid Term,39.0,50,Term 1
+1046,Maths,Unit Test,20.0,25,Term 2
+1046,Science,Unit Test,21.0,25,Term 2
+1046,English,Unit Test,17.0,25,Term 2
+1046,Gujarati,Unit Test,16.0,25,Term 2
+1046,Social Science,Unit Test,17.0,25,Term 2
+1046,Maths,Mid Term,39.0,50,Term 2
+1046,Science,Mid Term,45.0,50,Term 2
+1046,English,Mid Term,35.0,50,Term 2
+1046,Gujarati,Mid Term,36.0,50,Term 2
+1046,Social Science,Mid Term,42.0,50,Term 2
+1046,Maths,Unit Test,16.0,25,Term 3
+1046,Science,Unit Test,21.0,25,Term 3
+1046,English,Unit Test,11.0,25,Term 3
+1046,Gujarati,Unit Test,20.0,25,Term 3
+1046,Social Science,Unit Test,22.0,25,Term 3
+1046,Maths,Final,89.0,100,Term 3
+1046,Science,Final,83.0,100,Term 3
+1046,English,Final,78.0,100,Term 3
+1046,Gujarati,Final,71.0,100,Term 3
+1046,Social Science,Final,63.0,100,Term 3
+1047,Maths,Unit Test,14.0,25,Term 1
+1047,Science,Unit Test,11.0,25,Term 1
+1047,English,Unit Test,12.0,25,Term 1
+1047,Gujarati,Unit Test,12.0,25,Term 1
+1047,Social Science,Unit Test,13.0,25,Term 1
+1047,Maths,Mid Term,19.0,50,Term 1
+1047,Science,Mid Term,26.0,50,Term 1
+1047,English,Mid Term,32.0,50,Term 1
+1047,Gujarati,Mid Term,32.0,50,Term 1
+1047,Social Science,Mid Term,19.0,50,Term 1
+1047,Maths,Unit Test,,25,Term 2
+1047,Science,Unit Test,13.0,25,Term 2
+1047,English,Unit Test,12.0,25,Term 2
+1047,Gujarati,Unit Test,8.0,25,Term 2
+1047,Social Science,Unit Test,13.0,25,Term 2
+1047,Maths,Mid Term,29.0,50,Term 2
+1047,Science,Mid Term,21.0,50,Term 2
+1047,English,Mid Term,25.0,50,Term 2
+1047,Gujarati,Mid Term,29.0,50,Term 2
+1047,Social Science,Mid Term,29.0,50,Term 2
+1047,Maths,Unit Test,13.0,25,Term 3
+1047,Science,Unit Test,16.0,25,Term 3
+1047,English,Unit Test,13.0,25,Term 3
+1047,Gujarati,Unit Test,13.0,25,Term 3
+1047,Social Science,Unit Test,15.0,25,Term 3
+1047,Maths,Final,63.0,100,Term 3
+1047,Science,Final,78.0,100,Term 3
+1047,English,Final,52.0,100,Term 3
+1047,Gujarati,Final,68.0,100,Term 3
+1047,Social Science,Final,51.0,100,Term 3
+1048,Maths,Unit Test,13.0,25,Term 1
+1048,Science,Unit Test,12.0,25,Term 1
+1048,English,Unit Test,14.0,25,Term 1
+1048,Gujarati,Unit Test,14.0,25,Term 1
+1048,Social Science,Unit Test,11.0,25,Term 1
+1048,Maths,Mid Term,22.0,50,Term 1
+1048,Science,Mid Term,24.0,50,Term 1
+1048,English,Mid Term,40.0,50,Term 1
+1048,Gujarati,Mid Term,40.0,50,Term 1
+1048,Social Science,Mid Term,33.0,50,Term 1
+1048,Maths,Unit Test,21.0,25,Term 2
+1048,Science,Unit Test,18.0,25,Term 2
+1048,English,Unit Test,16.0,25,Term 2
+1048,Gujarati,Unit Test,14.0,25,Term 2
+1048,Social Science,Unit Test,16.0,25,Term 2
+1048,Maths,Mid Term,37.0,50,Term 2
+1048,Science,Mid Term,30.0,50,Term 2
+1048,English,Mid Term,30.0,50,Term 2
+1048,Gujarati,Mid Term,36.0,50,Term 2
+1048,Social Science,Mid Term,27.0,50,Term 2
+1048,Maths,Unit Test,15.0,25,Term 3
+1048,Science,Unit Test,14.0,25,Term 3
+1048,English,Unit Test,16.0,25,Term 3
+1048,Gujarati,Unit Test,21.0,25,Term 3
+1048,Social Science,Unit Test,14.0,25,Term 3
+1048,Maths,Final,70.0,100,Term 3
+1048,Science,Final,62.0,100,Term 3
+1048,English,Final,59.0,100,Term 3
+1048,Gujarati,Final,54.0,100,Term 3
+1048,Social Science,Final,70.0,100,Term 3
+1049,Maths,Unit Test,16.0,25,Term 1
+1049,Science,Unit Test,16.0,25,Term 1
+1049,English,Unit Test,13.0,25,Term 1
+1049,Gujarati,Unit Test,17.0,25,Term 1
+1049,Social Science,Unit Test,15.0,25,Term 1
+1049,Maths,Mid Term,23.0,50,Term 1
+1049,Science,Mid Term,35.0,50,Term 1
+1049,English,Mid Term,28.0,50,Term 1
+1049,Gujarati,Mid Term,30.0,50,Term 1
+1049,Social Science,Mid Term,30.0,50,Term 1
+1049,Maths,Unit Test,17.0,25,Term 2
+1049,Science,Unit Test,14.0,25,Term 2
+1049,English,Unit Test,16.0,25,Term 2
+1049,Gujarati,Unit Test,21.0,25,Term 2
+1049,Social Science,Unit Test,17.0,25,Term 2
+1049,Maths,Mid Term,34.0,50,Term 2
+1049,Science,Mid Term,27.0,50,Term 2
+1049,English,Mid Term,41.0,50,Term 2
+1049,Gujarati,Mid Term,28.0,50,Term 2
+1049,Social Science,Mid Term,35.0,50,Term 2
+1049,Maths,Unit Test,11.0,25,Term 3
+1049,Science,Unit Test,16.0,25,Term 3
+1049,English,Unit Test,14.0,25,Term 3
+1049,Gujarati,Unit Test,20.0,25,Term 3
+1049,Social Science,Unit Test,23.0,25,Term 3
+1049,Maths,Final,44.0,100,Term 3
+1049,Science,Final,68.0,100,Term 3
+1049,English,Final,60.0,100,Term 3
+1049,Gujarati,Final,64.0,100,Term 3
+1049,Social Science,Final,55.0,100,Term 3
+1050,Maths,Unit Test,19.0,25,Term 1
+1050,Science,Unit Test,22.0,25,Term 1
+1050,English,Unit Test,21.0,25,Term 1
+1050,Gujarati,Unit Test,20.0,25,Term 1
+1050,Social Science,Unit Test,15.0,25,Term 1
+1050,Maths,Mid Term,33.0,50,Term 1
+1050,Science,Mid Term,36.0,50,Term 1
+1050,English,Mid Term,35.0,50,Term 1
+1050,Gujarati,Mid Term,41.0,50,Term 1
+1050,Social Science,Mid Term,38.0,50,Term 1
+1050,Maths,Unit Test,21.0,25,Term 2
+1050,Science,Unit Test,21.0,25,Term 2
+1050,English,Unit Test,18.0,25,Term 2
+1050,Gujarati,Unit Test,22.0,25,Term 2
+1050,Social Science,Unit Test,20.0,25,Term 2
+1050,Maths,Mid Term,40.0,50,Term 2
+1050,Science,Mid Term,35.0,50,Term 2
+1050,English,Mid Term,38.0,50,Term 2
+1050,Gujarati,Mid Term,38.0,50,Term 2
+1050,Social Science,Mid Term,44.0,50,Term 2
+1050,Maths,Unit Test,17.0,25,Term 3
+1050,Science,Unit Test,21.0,25,Term 3
+1050,English,Unit Test,22.0,25,Term 3
+1050,Gujarati,Unit Test,17.0,25,Term 3
+1050,Social Science,Unit Test,19.0,25,Term 3
+1050,Maths,Final,77.0,100,Term 3
+1050,Science,Final,89.0,100,Term 3
+1050,English,Final,86.0,100,Term 3
+1050,Gujarati,Final,93.0,100,Term 3
+1050,Social Science,Final,80.0,100,Term 3
+1051,Maths,Unit Test,16.0,25,Term 1
+1051,Science,Unit Test,13.0,25,Term 1
+1051,English,Unit Test,13.0,25,Term 1
+1051,Gujarati,Unit Test,15.0,25,Term 1
+1051,Social Science,Unit Test,15.0,25,Term 1
+1051,Maths,Mid Term,,50,Term 1
+1051,Science,Mid Term,21.0,50,Term 1
+1051,English,Mid Term,27.0,50,Term 1
+1051,Gujarati,Mid Term,29.0,50,Term 1
+1051,Social Science,Mid Term,31.0,50,Term 1
+1051,Maths,Unit Test,14.0,25,Term 2
+1051,Science,Unit Test,17.0,25,Term 2
+1051,English,Unit Test,14.0,25,Term 2
+1051,Gujarati,Unit Test,12.0,25,Term 2
+1051,Social Science,Unit Test,17.0,25,Term 2
+1051,Maths,Mid Term,34.0,50,Term 2
+1051,Science,Mid Term,25.0,50,Term 2
+1051,English,Mid Term,24.0,50,Term 2
+1051,Gujarati,Mid Term,30.0,50,Term 2
+1051,Social Science,Mid Term,24.0,50,Term 2
+1051,Maths,Unit Test,16.0,25,Term 3
+1051,Science,Unit Test,15.0,25,Term 3
+1051,English,Unit Test,16.0,25,Term 3
+1051,Gujarati,Unit Test,15.0,25,Term 3
+1051,Social Science,Unit Test,17.0,25,Term 3
+1051,Maths,Final,55.0,100,Term 3
+1051,Science,Final,67.0,100,Term 3
+1051,English,Final,79.0,100,Term 3
+1051,Gujarati,Final,51.0,100,Term 3
+1051,Social Science,Final,53.0,100,Term 3
+1052,Maths,Unit Test,12.0,25,Term 1
+1052,Science,Unit Test,16.0,25,Term 1
+1052,English,Unit Test,15.0,25,Term 1
+1052,Gujarati,Unit Test,12.0,25,Term 1
+1052,Social Science,Unit Test,12.0,25,Term 1
+1052,Maths,Mid Term,26.0,50,Term 1
+1052,Science,Mid Term,18.0,50,Term 1
+1052,English,Mid Term,25.0,50,Term 1
+1052,Gujarati,Mid Term,23.0,50,Term 1
+1052,Social Science,Mid Term,16.0,50,Term 1
+1052,Maths,Unit Test,9.0,25,Term 2
+1052,Science,Unit Test,16.0,25,Term 2
+1052,English,Unit Test,13.0,25,Term 2
+1052,Gujarati,Unit Test,16.0,25,Term 2
+1052,Social Science,Unit Test,12.0,25,Term 2
+1052,Maths,Mid Term,22.0,50,Term 2
+1052,Science,Mid Term,20.0,50,Term 2
+1052,English,Mid Term,27.0,50,Term 2
+1052,Gujarati,Mid Term,22.0,50,Term 2
+1052,Social Science,Mid Term,27.0,50,Term 2
+1052,Maths,Unit Test,10.0,25,Term 3
+1052,Science,Unit Test,13.0,25,Term 3
+1052,English,Unit Test,8.0,25,Term 3
+1052,Gujarati,Unit Test,14.0,25,Term 3
+1052,Social Science,Unit Test,13.0,25,Term 3
+1052,Maths,Final,37.0,100,Term 3
+1052,Science,Final,40.0,100,Term 3
+1052,English,Final,51.0,100,Term 3
+1052,Gujarati,Final,64.0,100,Term 3
+1052,Social Science,Final,52.0,100,Term 3
+1053,Maths,Unit Test,13.0,25,Term 1
+1053,Science,Unit Test,6.0,25,Term 1
+1053,English,Unit Test,9.0,25,Term 1
+1053,Gujarati,Unit Test,5.0,25,Term 1
+1053,Social Science,Unit Test,8.0,25,Term 1
+1053,Maths,Mid Term,22.0,50,Term 1
+1053,Science,Mid Term,12.0,50,Term 1
+1053,English,Mid Term,19.0,50,Term 1
+1053,Gujarati,Mid Term,14.0,50,Term 1
+1053,Social Science,Mid Term,5.0,50,Term 1
+1053,Maths,Unit Test,10.0,25,Term 2
+1053,Science,Unit Test,9.0,25,Term 2
+1053,English,Unit Test,11.0,25,Term 2
+1053,Gujarati,Unit Test,16.0,25,Term 2
+1053,Social Science,Unit Test,7.0,25,Term 2
+1053,Maths,Mid Term,19.0,50,Term 2
+1053,Science,Mid Term,11.0,50,Term 2
+1053,English,Mid Term,16.0,50,Term 2
+1053,Gujarati,Mid Term,13.0,50,Term 2
+1053,Social Science,Mid Term,12.0,50,Term 2
+1053,Maths,Unit Test,10.0,25,Term 3
+1053,Science,Unit Test,13.0,25,Term 3
+1053,English,Unit Test,8.0,25,Term 3
+1053,Gujarati,Unit Test,9.0,25,Term 3
+1053,Social Science,Unit Test,13.0,25,Term 3
+1053,Maths,Final,18.0,100,Term 3
+1053,Science,Final,33.0,100,Term 3
+1053,English,Final,31.0,100,Term 3
+1053,Gujarati,Final,44.0,100,Term 3
+1053,Social Science,Final,39.0,100,Term 3
+1054,Maths,Unit Test,20.0,25,Term 1
+1054,Science,Unit Test,16.0,25,Term 1
+1054,English,Unit Test,19.0,25,Term 1
+1054,Gujarati,Unit Test,17.0,25,Term 1
+1054,Social Science,Unit Test,12.0,25,Term 1
+1054,Maths,Mid Term,21.0,50,Term 1
+1054,Science,Mid Term,30.0,50,Term 1
+1054,English,Mid Term,37.0,50,Term 1
+1054,Gujarati,Mid Term,27.0,50,Term 1
+1054,Social Science,Mid Term,34.0,50,Term 1
+1054,Maths,Unit Test,14.0,25,Term 2
+1054,Science,Unit Test,16.0,25,Term 2
+1054,English,Unit Test,14.0,25,Term 2
+1054,Gujarati,Unit Test,13.0,25,Term 2
+1054,Social Science,Unit Test,20.0,25,Term 2
+1054,Maths,Mid Term,32.0,50,Term 2
+1054,Science,Mid Term,29.0,50,Term 2
+1054,English,Mid Term,32.0,50,Term 2
+1054,Gujarati,Mid Term,32.0,50,Term 2
+1054,Social Science,Mid Term,31.0,50,Term 2
+1054,Maths,Unit Test,11.0,25,Term 3
+1054,Science,Unit Test,16.0,25,Term 3
+1054,English,Unit Test,19.0,25,Term 3
+1054,Gujarati,Unit Test,20.0,25,Term 3
+1054,Social Science,Unit Test,16.0,25,Term 3
+1054,Maths,Final,59.0,100,Term 3
+1054,Science,Final,48.0,100,Term 3
+1054,English,Final,43.0,100,Term 3
+1054,Gujarati,Final,45.0,100,Term 3
+1054,Social Science,Final,62.0,100,Term 3
+1055,Maths,Unit Test,14.0,25,Term 1
+1055,Science,Unit Test,16.0,25,Term 1
+1055,English,Unit Test,17.0,25,Term 1
+1055,Gujarati,Unit Test,17.0,25,Term 1
+1055,Social Science,Unit Test,13.0,25,Term 1
+1055,Maths,Mid Term,34.0,50,Term 1
+1055,Science,Mid Term,41.0,50,Term 1
+1055,English,Mid Term,34.0,50,Term 1
+1055,Gujarati,Mid Term,32.0,50,Term 1
+1055,Social Science,Mid Term,37.0,50,Term 1
+1055,Maths,Unit Test,16.0,25,Term 2
+1055,Science,Unit Test,20.0,25,Term 2
+1055,English,Unit Test,12.0,25,Term 2
+1055,Gujarati,Unit Test,22.0,25,Term 2
+1055,Social Science,Unit Test,18.0,25,Term 2
+1055,Maths,Mid Term,35.0,50,Term 2
+1055,Science,Mid Term,31.0,50,Term 2
+1055,English,Mid Term,34.0,50,Term 2
+1055,Gujarati,Mid Term,24.0,50,Term 2
+1055,Social Science,Mid Term,33.0,50,Term 2
+1055,Maths,Unit Test,18.0,25,Term 3
+1055,Science,Unit Test,16.0,25,Term 3
+1055,English,Unit Test,21.0,25,Term 3
+1055,Gujarati,Unit Test,19.0,25,Term 3
+1055,Social Science,Unit Test,16.0,25,Term 3
+1055,Maths,Final,56.0,100,Term 3
+1055,Science,Final,74.0,100,Term 3
+1055,English,Final,49.0,100,Term 3
+1055,Gujarati,Final,66.0,100,Term 3
+1055,Social Science,Final,77.0,100,Term 3
+1056,Maths,Unit Test,19.0,25,Term 1
+1056,Science,Unit Test,25.0,25,Term 1
+1056,English,Unit Test,18.0,25,Term 1
+1056,Gujarati,Unit Test,24.0,25,Term 1
+1056,Social Science,Unit Test,18.0,25,Term 1
+1056,Maths,Mid Term,34.0,50,Term 1
+1056,Science,Mid Term,45.0,50,Term 1
+1056,English,Mid Term,40.0,50,Term 1
+1056,Gujarati,Mid Term,38.0,50,Term 1
+1056,Social Science,Mid Term,47.0,50,Term 1
+1056,Maths,Unit Test,22.0,25,Term 2
+1056,Science,Unit Test,24.0,25,Term 2
+1056,English,Unit Test,19.0,25,Term 2
+1056,Gujarati,Unit Test,19.0,25,Term 2
+1056,Social Science,Unit Test,19.0,25,Term 2
+1056,Maths,Mid Term,43.0,50,Term 2
+1056,Science,Mid Term,39.0,50,Term 2
+1056,English,Mid Term,42.0,50,Term 2
+1056,Gujarati,Mid Term,47.0,50,Term 2
+1056,Social Science,Mid Term,40.0,50,Term 2
+1056,Maths,Unit Test,21.0,25,Term 3
+1056,Science,Unit Test,21.0,25,Term 3
+1056,English,Unit Test,19.0,25,Term 3
+1056,Gujarati,Unit Test,23.0,25,Term 3
+1056,Social Science,Unit Test,21.0,25,Term 3
+1056,Maths,Final,93.0,100,Term 3
+1056,Science,Final,73.0,100,Term 3
+1056,English,Final,78.0,100,Term 3
+1056,Gujarati,Final,83.0,100,Term 3
+1056,Social Science,Final,93.0,100,Term 3
+1057,Maths,Unit Test,20.0,25,Term 1
+1057,Science,Unit Test,15.0,25,Term 1
+1057,English,Unit Test,17.0,25,Term 1
+1057,Gujarati,Unit Test,15.0,25,Term 1
+1057,Social Science,Unit Test,12.0,25,Term 1
+1057,Maths,Mid Term,40.0,50,Term 1
+1057,Science,Mid Term,28.0,50,Term 1
+1057,English,Mid Term,31.0,50,Term 1
+1057,Gujarati,Mid Term,27.0,50,Term 1
+1057,Social Science,Mid Term,38.0,50,Term 1
+1057,Maths,Unit Test,16.0,25,Term 2
+1057,Science,Unit Test,18.0,25,Term 2
+1057,English,Unit Test,23.0,25,Term 2
+1057,Gujarati,Unit Test,15.0,25,Term 2
+1057,Social Science,Unit Test,18.0,25,Term 2
+1057,Maths,Mid Term,39.0,50,Term 2
+1057,Science,Mid Term,34.0,50,Term 2
+1057,English,Mid Term,31.0,50,Term 2
+1057,Gujarati,Mid Term,24.0,50,Term 2
+1057,Social Science,Mid Term,35.0,50,Term 2
+1057,Maths,Unit Test,13.0,25,Term 3
+1057,Science,Unit Test,20.0,25,Term 3
+1057,English,Unit Test,14.0,25,Term 3
+1057,Gujarati,Unit Test,16.0,25,Term 3
+1057,Social Science,Unit Test,15.0,25,Term 3
+1057,Maths,Final,74.0,100,Term 3
+1057,Science,Final,59.0,100,Term 3
+1057,English,Final,62.0,100,Term 3
+1057,Gujarati,Final,70.0,100,Term 3
+1057,Social Science,Final,75.0,100,Term 3
+1058,Maths,Unit Test,18.0,25,Term 1
+1058,Science,Unit Test,10.0,25,Term 1
+1058,English,Unit Test,16.0,25,Term 1
+1058,Gujarati,Unit Test,18.0,25,Term 1
+1058,Social Science,Unit Test,18.0,25,Term 1
+1058,Maths,Mid Term,39.0,50,Term 1
+1058,Science,Mid Term,23.0,50,Term 1
+1058,English,Mid Term,33.0,50,Term 1
+1058,Gujarati,Mid Term,29.0,50,Term 1
+1058,Social Science,Mid Term,25.0,50,Term 1
+1058,Maths,Unit Test,18.0,25,Term 2
+1058,Science,Unit Test,14.0,25,Term 2
+1058,English,Unit Test,17.0,25,Term 2
+1058,Gujarati,Unit Test,16.0,25,Term 2
+1058,Social Science,Unit Test,13.0,25,Term 2
+1058,Maths,Mid Term,35.0,50,Term 2
+1058,Science,Mid Term,24.0,50,Term 2
+1058,English,Mid Term,29.0,50,Term 2
+1058,Gujarati,Mid Term,31.0,50,Term 2
+1058,Social Science,Mid Term,32.0,50,Term 2
+1058,Maths,Unit Test,16.0,25,Term 3
+1058,Science,Unit Test,16.0,25,Term 3
+1058,English,Unit Test,16.0,25,Term 3
+1058,Gujarati,Unit Test,17.0,25,Term 3
+1058,Social Science,Unit Test,13.0,25,Term 3
+1058,Maths,Final,72.0,100,Term 3
+1058,Science,Final,61.0,100,Term 3
+1058,English,Final,64.0,100,Term 3
+1058,Gujarati,Final,88.0,100,Term 3
+1058,Social Science,Final,47.0,100,Term 3
+1059,Maths,Unit Test,13.0,25,Term 1
+1059,Science,Unit Test,13.0,25,Term 1
+1059,English,Unit Test,14.0,25,Term 1
+1059,Gujarati,Unit Test,10.0,25,Term 1
+1059,Social Science,Unit Test,10.0,25,Term 1
+1059,Maths,Mid Term,30.0,50,Term 1
+1059,Science,Mid Term,25.0,50,Term 1
+1059,English,Mid Term,30.0,50,Term 1
+1059,Gujarati,Mid Term,22.0,50,Term 1
+1059,Social Science,Mid Term,30.0,50,Term 1
+1059,Maths,Unit Test,12.0,25,Term 2
+1059,Science,Unit Test,19.0,25,Term 2
+1059,English,Unit Test,16.0,25,Term 2
+1059,Gujarati,Unit Test,14.0,25,Term 2
+1059,Social Science,Unit Test,12.0,25,Term 2
+1059,Maths,Mid Term,28.0,50,Term 2
+1059,Science,Mid Term,25.0,50,Term 2
+1059,English,Mid Term,32.0,50,Term 2
+1059,Gujarati,Mid Term,26.0,50,Term 2
+1059,Social Science,Mid Term,36.0,50,Term 2
+1059,Maths,Unit Test,19.0,25,Term 3
+1059,Science,Unit Test,16.0,25,Term 3
+1059,English,Unit Test,10.0,25,Term 3
+1059,Gujarati,Unit Test,17.0,25,Term 3
+1059,Social Science,Unit Test,13.0,25,Term 3
+1059,Maths,Final,53.0,100,Term 3
+1059,Science,Final,45.0,100,Term 3
+1059,English,Final,50.0,100,Term 3
+1059,Gujarati,Final,60.0,100,Term 3
+1059,Social Science,Final,50.0,100,Term 3
+1060,Maths,Unit Test,19.0,25,Term 1
+1060,Science,Unit Test,22.0,25,Term 1
+1060,English,Unit Test,17.0,25,Term 1
+1060,Gujarati,Unit Test,16.0,25,Term 1
+1060,Social Science,Unit Test,15.0,25,Term 1
+1060,Maths,Mid Term,28.0,50,Term 1
+1060,Science,Mid Term,43.0,50,Term 1
+1060,English,Mid Term,30.0,50,Term 1
+1060,Gujarati,Mid Term,34.0,50,Term 1
+1060,Social Science,Mid Term,36.0,50,Term 1
+1060,Maths,Unit Test,15.0,25,Term 2
+1060,Science,Unit Test,16.0,25,Term 2
+1060,English,Unit Test,15.0,25,Term 2
+1060,Gujarati,Unit Test,13.0,25,Term 2
+1060,Social Science,Unit Test,17.0,25,Term 2
+1060,Maths,Mid Term,36.0,50,Term 2
+1060,Science,Mid Term,29.0,50,Term 2
+1060,English,Mid Term,37.0,50,Term 2
+1060,Gujarati,Mid Term,35.0,50,Term 2
+1060,Social Science,Mid Term,26.0,50,Term 2
+1060,Maths,Unit Test,23.0,25,Term 3
+1060,Science,Unit Test,24.0,25,Term 3
+1060,English,Unit Test,18.0,25,Term 3
+1060,Gujarati,Unit Test,23.0,25,Term 3
+1060,Social Science,Unit Test,15.0,25,Term 3
+1060,Maths,Final,65.0,100,Term 3
+1060,Science,Final,74.0,100,Term 3
+1060,English,Final,53.0,100,Term 3
+1060,Gujarati,Final,73.0,100,Term 3
+1060,Social Science,Final,92.0,100,Term 3
